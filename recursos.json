@@ -2458,6 +2458,18 @@
           "l": "EN"
         },
         {
+          "n": "promptfoo",
+          "u": "https://github.com/promptfoo/promptfoo",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Herramienta libre (MIT) para auditar y hacer «red team» de tus propias aplicaciones con LLM: lanza ataques automáticos (inyección de prompt, fuga de datos, jailbreak…) mapeados al OWASP LLM Top 10 y da un informe. Complementa a garak; se ejecuta en local. Para clase, contra un modelo local con Ollama.",
+          "alta": "2026-12-18"
+        },
+        {
           "n": "Unit 42 · LLM maliciosos (WormGPT 4, KawaiiGPT)",
           "u": "https://unit42.paloaltonetworks.com/dilemma-of-ai-malicious-llms/",
           "t": "informe",
@@ -2588,6 +2600,18 @@
           ],
           "d": "Fuentes, formatos y plataformas de inteligencia de amenazas.",
           "alta": "2026-11-26"
+        },
+        {
+          "n": "Awesome MCP Security",
+          "u": "https://github.com/Puliczek/awesome-mcp-security",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Lista curada sobre seguridad del Model Context Protocol (MCP), el estándar que conecta asistentes de IA con herramientas: consideraciones oficiales, artículos, casos reales (inyección de prompt, servidores MCP maliciosos, exfiltración) y defensas. Superficie de ataque nueva: un incidente puede venir hoy de un servidor MCP no vigilado.",
+          "alta": "2026-12-18"
         },
         {
           "n": "awesome-forensics",
