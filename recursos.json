@@ -2479,6 +2479,66 @@
           ],
           "d": "Análisis técnico de modelos sin salvaguardas vendidos o repartidos para el cibercrimen.",
           "alta": "2026-12-11"
+        },
+        {
+          "n": "Security Review (Anthropic)",
+          "u": "https://github.com/anthropics/claude-code-security-review",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Revisión de seguridad propia de Anthropic para Claude Code: recorre un diff de código, señala los fallos reales e ignora el ruido. Pensada como control previo a fusionar un cambio (pre-merge). Flujo de desarrollador: para la explicación en clase, no para el alumnado."
+        },
+        {
+          "n": "Trail of Bits · skills",
+          "u": "https://github.com/trailofbits/skills",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Catálogo de skills de auditoría de una firma de seguridad reconocida (análisis estático con CodeQL/Semgrep, revisión diferencial de PR). Licencia CC BY-SA 4.0. Muestra cómo audita código un equipo profesional; tangencial a incidentes, de ahí que sea solo de apoyo docente."
+        },
+        {
+          "n": "SkillSpector (NVIDIA)",
+          "u": "https://github.com/NVIDIA/SkillSpector",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Escáner libre (Apache 2.0) que analiza una skill de IA antes de instalarla y detecta inyección de prompt, patrones maliciosos y riesgos. Ejemplo claro de cadena de suministro de agentes: un SKILL.md es una instrucción con permisos."
+        },
+        {
+          "n": "Agent Scan (Snyk)",
+          "u": "https://github.com/snyk/agent-scan",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Descubre y analiza componentes de agente en la máquina (skills, servidores MCP) buscando inyección de prompt y vulnerabilidades. Comparte nombres y descripciones con Snyk para el análisis: avisar de ello en clase."
+        },
+        {
+          "n": "MCP Scanner (Cisco)",
+          "u": "https://github.com/cisco-ai-defense/mcp-scanner",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Analiza servidores y herramientas MCP en busca de herramientas maliciosas, con reglas YARA y análisis con LLM. Complementa a «Awesome MCP Security»: pasa de la teoría del riesgo a comprobar un servidor concreto."
         }
       ]
     },
