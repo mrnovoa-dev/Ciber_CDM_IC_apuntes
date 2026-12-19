@@ -2732,6 +2732,17 @@
           "alta": "2026-12-11"
         },
         {
+          "n": "Google GTIG · AI Threat Tracker (malware con IA)",
+          "u": "https://cloud.google.com/blog/topics/threat-intelligence/ai-threat-tracker-advances-in-threat-actor-usage-of-ai-tools",
+          "t": "informe",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Informe del grupo de inteligencia de amenazas de Google (nov. 2025): por primera vez se detectan familias de malware que consultan un LLM en tiempo de ejecución (PROMPTFLUX reescribe su código con Gemini; PROMPTSTEAL, de APT28, genera órdenes al vuelo). Enganche defensivo: vigilar endpoints que llaman a APIs de IA y mantener el EDR activo."
+        },
+        {
           "n": "Security Review (Anthropic)",
           "u": "https://github.com/anthropics/claude-code-security-review",
           "t": "herramienta",
@@ -3632,6 +3643,16 @@
           ],
           "d": "«Completely Ridiculous API»: API deliberadamente vulnerable de OWASP para practicar los fallos de la lista API Security Top 10 (como BOLA) en un entorno propio.",
           "alta": "2026-12-19"
+        },
+        {
+          "n": "Splunk BOTS v3 (Boss of the SOC)",
+          "u": "https://github.com/splunk/botsv3",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Conjunto de datos libre de Splunk con un escenario real de ataque (APT) y sus preguntas y respuestas, para practicar investigación y detección como analista de SOC. Se puede cargar en Splunk o adaptar a otro SIEM del laboratorio."
         }
       ]
     },
