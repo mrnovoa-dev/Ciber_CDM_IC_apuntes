@@ -307,6 +307,50 @@
           "d": "Estándar abierto de verificación de seguridad de aplicaciones web (OWASP, mayo 2025; CC BY-SA). A diferencia del Top 10 (riesgos más comunes), es una lista completa de requisitos comprobables en tres niveles acumulativos (L1 básico, L2, L3); sirve de checklist para verificar una app o pedirla en un contrato."
         },
         {
+          "n": "OWASP MASVS (seguridad móvil)",
+          "u": "https://owasp.org/www-project-mobile-application-security/",
+          "t": "norma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "profe": true,
+          "d": "Estándar de verificación de seguridad para apps móviles (OWASP, flagship, CC): el equivalente del ASVS pero para Android/iOS, dentro del proyecto MAS (MASVS + guía de pruebas MASTG). Tangencial a incidentes; de apoyo si el grupo trabaja seguridad móvil."
+        },
+        {
+          "n": "NIST NICE · marco de competencias",
+          "u": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center",
+          "t": "norma",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "profe": true,
+          "d": "Marco del NIST que describe los roles, tareas y competencias de la fuerza laboral de ciberseguridad (analista SOC, respuesta a incidentes, forense…). Útil para situar perfiles profesionales; la orientación de carrera del alumnado ya está en el itinerario de aprendizaje."
+        },
+        {
+          "n": "CISA · Cross-Sector Performance Goals (CPG)",
+          "u": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
+          "t": "norma",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "profe": true,
+          "d": "Línea base voluntaria de CISA para infraestructuras críticas, alineada con el NIST CSF y agrupada en pocas categorías (cuentas, dispositivos, datos, gobernanza…). Pensada para EE. UU.; en España el referente equivalente es el ENS, y la higiene básica ya la cubren los CIS Controls (IG1)."
+        },
+        {
+          "n": "Criptografía post-cuántica (NIST FIPS 203/204/205)",
+          "u": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+          "t": "norma",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "profe": true,
+          "d": "Primeros estándares del NIST resistentes a ordenadores cuánticos (ago. 2024): FIPS 203 (ML-KEM, intercambio de claves), 204 (ML-DSA) y 205 (SLH-DSA, firma). CISA/NSA/NIST recomiendan empezar por un inventario criptográfico. Prospectivo: contexto, no contenido evaluable del módulo."
+        },
+        {
           "n": "CIS Controls v8.1 (español)",
           "u": "https://learn.cisecurity.org/controls-v8.1-spanish",
           "t": "norma",
