@@ -1527,6 +1527,48 @@
           ],
           "d": "Alertas por correo cuando aparece tu nombre, tu dominio o tu marca: una forma barata de vigilar la propia huella.",
           "alta": "2026-12-19"
+        },
+        {
+          "n": "Mitaka",
+          "u": "https://github.com/ninoseki/mitaka",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Extensión de navegador (MIT): selecciona un indicador en cualquier página (IP, dominio, hash, URL, correo, CVE…) y, con el botón derecho, lo busca a la vez en decenas de servicios de inteligencia de amenazas. Detecta y «desarma» automáticamente el tipo de IoC."
+        },
+        {
+          "n": "InVID-WeVerify (verificación)",
+          "u": "https://www.invid-project.eu/tools-and-services/invid-verification-plugin/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Extensión del CERTH-ITI (proyectos UE InVID/WeVerify/vera.ai) para desmentir desinformación en vídeo, imagen, audio y texto: extrae fotogramas clave, hace búsqueda inversa, lee metadatos y analiza. Útil para verificar material y para medios forenses."
+        },
+        {
+          "n": "Wappalyzer",
+          "u": "https://www.wappalyzer.com/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Extensión que identifica las tecnologías de un sitio (CMS, framework, servidor, analítica). Reconocimiento pasivo: ayuda a entender la superficie de un objetivo propio o autorizado. La detección básica es gratuita; el resto es de pago."
+        },
+        {
+          "n": "SingleFile",
+          "u": "https://github.com/gildas-lormeau/SingleFile",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Extensión libre que guarda una página web completa en un único archivo HTML. Sirve para preservar evidencia de una web (por ejemplo, un sitio de phishing) tal como se vio, con su fecha, antes de que cambie o desaparezca."
         }
       ],
       "origen": "Incluye el tema de un reel de cyberwithjohann («5 search engines hackers use instead of Google, and what they show about your own network»); selección propia, no la lista del vídeo."
@@ -1766,6 +1808,26 @@
           ],
           "d": "Cómo encontrar tu teléfono, dirección o correo en el buscador y pedir su retirada; no borra la web de origen.",
           "alta": "2026-12-19"
+        },
+        {
+          "n": "Privacy Badger (EFF)",
+          "u": "https://privacybadger.org/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Extensión de la EFF que aprende y bloquea los rastreadores ocultos que te siguen entre webs. Complementa a uBlock Origin: uno bloquea anuncios y scripts; este, el seguimiento entre sitios."
+        },
+        {
+          "n": "ClearURLs",
+          "u": "https://docs.clearurls.xyz/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Extensión libre que elimina de los enlaces los parámetros de seguimiento (utm_, fbclid…) antes de abrirlos o compartirlos. Reduce la huella y evita filtrar de dónde vienes."
         }
       ]
     },
