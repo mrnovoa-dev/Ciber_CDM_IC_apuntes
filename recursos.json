@@ -830,6 +830,17 @@
           "d": "Reglas para identificar malware por patrones."
         },
         {
+          "n": "oletools (olevba)",
+          "u": "https://github.com/decalage2/oletools",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Suite de Python (Decalage) para analizar documentos de Office sin abrirlos: olevba extrae y marca las macros VBA sospechosas (Auto_Open, Shell, descargas, ofuscación) y oleid da un resumen de riesgo. Clave para examinar un adjunto de phishing (.docm, .xlsm) de forma segura. Incluida en REMnux."
+        },
+        {
           "n": "VirusTotal",
           "u": "https://www.virustotal.com/",
           "t": "web",
