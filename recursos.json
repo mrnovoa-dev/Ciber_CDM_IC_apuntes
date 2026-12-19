@@ -2710,6 +2710,17 @@
           "alta": "2026-12-18"
         },
         {
+          "n": "PyRIT (Microsoft)",
+          "u": "https://github.com/Azure/PyRIT",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Marco libre (MIT) del equipo de IA de Microsoft para «red team» automatizado de sistemas de IA generativa: lanza ataques multironda que adaptan el prompt según la respuesta del modelo y buscan tanto fallos de seguridad como de IA responsable. Completa a garak y promptfoo; en clase, contra un modelo local."
+        },
+        {
           "n": "Unit 42 · LLM maliciosos (WormGPT 4, KawaiiGPT)",
           "u": "https://unit42.paloaltonetworks.com/dilemma-of-ai-malicious-llms/",
           "t": "informe",
