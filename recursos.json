@@ -111,7 +111,8 @@
             "UD2",
             "UD5"
           ],
-          "d": "CERT de referencia para ciudadanía y sector privado: avisos, taxonomía y notificación de incidentes."
+          "d": "CERT de referencia para ciudadanía y sector privado: avisos, taxonomía y notificación de incidentes.",
+          "dest": true
         },
         {
           "n": "Línea 017 de ayuda en ciberseguridad",
@@ -132,7 +133,8 @@
             "UD1",
             "UD5"
           ],
-          "d": "CERT del sector público: guías CCN-STIC, ENS, informes de amenazas y Jornadas STIC."
+          "d": "CERT del sector público: guías CCN-STIC, ENS, informes de amenazas y Jornadas STIC.",
+          "dest": true
         },
         {
           "n": "AEPD",
@@ -419,7 +421,8 @@
             "UD2",
             "UD3"
           ],
-          "d": "Matriz de tácticas y técnicas reales; Wazuh etiqueta sus alertas con ella."
+          "d": "Matriz de tácticas y técnicas reales; Wazuh etiqueta sus alertas con ella.",
+          "dest": true
         },
         {
           "n": "ATT&CK Navigator",
@@ -482,7 +485,8 @@
           "ud": [
             "UD3"
           ],
-          "d": "Los diez riesgos principales de aplicaciones web (edición 2025, con A09 «fallos de registro y alertas»)."
+          "d": "Los diez riesgos principales de aplicaciones web (edición 2025, con A09 «fallos de registro y alertas»).",
+          "dest": true
         },
         {
           "n": "OWASP Top 10 para aplicaciones LLM",
@@ -512,7 +516,8 @@
             "UD3",
             "UD4"
           ],
-          "d": "SIEM/XDR principal del módulo: agentes, reglas, FIM, SCA y Active Response."
+          "d": "SIEM/XDR principal del módulo: agentes, reglas, FIM, SCA y Active Response.",
+          "dest": true
         },
         {
           "n": "Suricata · User Guide",
@@ -817,7 +822,8 @@
             "UD3"
           ],
           "d": "Decodificar, descifrar y transformar datos (Base64, XOR, hashes…) en el navegador.",
-          "alta": "2026-11-26"
+          "alta": "2026-11-26",
+          "dest": true
         },
         {
           "n": "YARA",
@@ -848,7 +854,8 @@
           "ud": [
             "UD3"
           ],
-          "d": "Análisis de ficheros, URL y hashes con decenas de motores. Ojo: lo que se sube es público."
+          "d": "Análisis de ficheros, URL y hashes con decenas de motores. Ojo: lo que se sube es público.",
+          "dest": true
         },
         {
           "n": "URLhaus",
@@ -1515,7 +1522,8 @@
             "UD5"
           ],
           "d": "Comprueba si un correo aparece en filtraciones conocidas.",
-          "alta": "2026-11-26"
+          "alta": "2026-11-26",
+          "dest": true
         },
         {
           "n": "waybackurls",
@@ -3431,7 +3439,8 @@
             "UD2",
             "UD3"
           ],
-          "d": "Formación práctica en «salas» guiadas con máquinas virtuales en el navegador: fundamentos, herramientas, ataque y defensa paso a paso. Muchas salas son gratuitas; la ruta SOC Level 1 prepara la certificación SAL1."
+          "d": "Formación práctica en «salas» guiadas con máquinas virtuales en el navegador: fundamentos, herramientas, ataque y defensa paso a paso. Muchas salas son gratuitas; la ruta SOC Level 1 prepara la certificación SAL1.",
+          "dest": true
         },
         {
           "n": "Lista de salas gratuitas de TryHackMe",
@@ -4228,7 +4237,8 @@
           "t": "noticias",
           "l": "EN",
           "ud": [],
-          "d": "Actualidad de vulnerabilidades, campañas y brechas."
+          "d": "Actualidad de vulnerabilidades, campañas y brechas.",
+          "dest": true
         },
         {
           "n": "BleepingComputer",
