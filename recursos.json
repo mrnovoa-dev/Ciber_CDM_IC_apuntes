@@ -4173,6 +4173,18 @@
           "d": "Servidor de identidad libre (OIDC y SAML) que se levanta con Docker para practicar SSO y MFA.",
           "dest": "",
           "alta": "2026-12-21"
+        },
+        {
+          "n": "TryHackMe · Linux Fundamentals (partes 1 a 3)",
+          "u": "https://tryhackme.com/module/linux-fundamentals",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Salas gratuitas con una máquina Linux en el navegador: navegación, permisos, procesos, SSH y cron.",
+          "dest": "",
+          "alta": "2026-12-21"
         }
       ]
     },
@@ -4636,6 +4648,17 @@
             "UD2"
           ],
           "d": "Simulador de redes gratuito con cuenta de Cisco NetAcad: subredes, enrutamiento y cortafuegos sin equipos reales.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Tutorial oficial de Python (en español)",
+          "u": "https://docs.python.org/es/3/tutorial/",
+          "t": "curso",
+          "l": "ES",
+          "ud": [
+            "UD3"
+          ],
+          "d": "El tutorial de la documentación oficial, traducido: tipos, funciones, ficheros, módulos y entornos virtuales.",
           "alta": "2026-12-21"
         }
       ]
@@ -5222,6 +5245,23 @@
           "precio": "Ver web de CompTIA",
           "nota": "El paso natural después de Security+ para el lado defensivo.",
           "encaje": 4,
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "AWS Certified Cloud Practitioner",
+          "u": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+          "t": "cert",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "emisor": "AWS",
+          "enfoque": "Fundamentos de AWS: responsabilidad compartida, IAM, facturación",
+          "nivel": "Inicial",
+          "formato": "Examen tipo test; curso de preparación gratuito en AWS Skill Builder",
+          "precio": "Ver web de AWS",
+          "nota": "Primer paso si el objetivo es seguridad en la nube; no es una certificación de seguridad.",
+          "encaje": 2,
           "alta": "2026-12-21"
         }
       ],
