@@ -4136,6 +4136,43 @@
             "UD2"
           ],
           "d": "Conjunto de datos libre de Splunk con un escenario real de ataque (APT) y sus preguntas y respuestas, para practicar investigación y detección como analista de SOC. Se puede cargar en Splunk o adaptar a otro SIEM del laboratorio."
+        },
+        {
+          "n": "Wireshark · capturas de ejemplo",
+          "u": "https://wiki.wireshark.org/SampleCaptures",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Capturas oficiales de muchos protocolos (DNS, TLS, SMB, ataques) para practicar sin capturar tráfico propio.",
+          "dest": "",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Atomic Red Team (Red Canary)",
+          "u": "https://github.com/redcanaryco/atomic-red-team",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Pruebas pequeñas mapeadas a ATT&CK para comprobar si el SIEM detecta cada técnica. Solo en VM del laboratorio.",
+          "dest": "",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Keycloak",
+          "u": "https://www.keycloak.org/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Servidor de identidad libre (OIDC y SAML) que se levanta con Docker para practicar SSO y MFA.",
+          "dest": "",
+          "alta": "2026-12-21"
         }
       ]
     },
@@ -4534,6 +4571,72 @@
           ],
           "d": "Documentación de referencia de HTML, CSS, JavaScript y del protocolo HTTP (cookies, cabeceras), la base para entender los fallos web.",
           "alta": "2026-12-19"
+        },
+        {
+          "n": "«The Linux Command Line» (William Shotts)",
+          "u": "https://linuxcommand.org/tlcl.php",
+          "t": "libro",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Libro gratuito en línea (licencia Creative Commons) para aprender la terminal y Bash desde cero.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "«Automate the Boring Stuff with Python» (Al Sweigart)",
+          "u": "https://automatetheboringstuff.com/",
+          "t": "libro",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Libro gratuito en línea: ficheros, expresiones regulares, CSV, JSON y API; base para automatizar el SOC.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "«OAuth 2.0 Simplified» (Aaron Parecki)",
+          "u": "https://www.oauth.com/",
+          "t": "libro",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Explicación gratuita y clara de OAuth 2.0, PKCE y OpenID Connect, de uno de los autores de los estándares.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "AWS Skill Builder · Cloud Practitioner Essentials",
+          "u": "https://skillbuilder.aws/",
+          "t": "curso",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Curso gratuito de fundamentos de AWS: responsabilidad compartida, IAM, almacenamiento y facturación.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Microsoft Learn · SC-900",
+          "u": "https://learn.microsoft.com/credentials/certifications/security-compliance-and-identity-fundamentals/",
+          "t": "curso",
+          "l": "ES",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Ruta gratuita (también en español) sobre identidad, Entra ID, Zero Trust y cumplimiento en Microsoft; el examen es de pago.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Cisco Packet Tracer",
+          "u": "https://www.netacad.com/cisco-packet-tracer",
+          "t": "herramienta",
+          "l": "ES",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Simulador de redes gratuito con cuenta de Cisco NetAcad: subredes, enrutamiento y cortafuegos sin equipos reales.",
+          "alta": "2026-12-21"
         }
       ]
     },
@@ -5050,6 +5153,76 @@
           "encaje": 2,
           "nota": "Solo si se apunta a entornos cloud; requiere experiencia previa con AWS.",
           "alta": "2026-11-26"
+        },
+        {
+          "n": "ISC2 Certified in Cybersecurity (CC)",
+          "u": "https://www.isc2.org/certifications/cc",
+          "t": "cert",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "emisor": "ISC2",
+          "enfoque": "Conceptos básicos generales en cinco dominios",
+          "nivel": "Inicial",
+          "formato": "Examen presencial en centros Pearson VUE",
+          "precio": "De pago desde el 20-may-2026 (fin del programa gratuito «One Million»)",
+          "nota": "Buena primera toma de contacto; poco práctica.",
+          "encaje": 2,
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Microsoft SC-900",
+          "u": "https://learn.microsoft.com/credentials/certifications/security-compliance-and-identity-fundamentals/",
+          "t": "cert",
+          "l": "ES",
+          "ud": [
+            "UD4"
+          ],
+          "emisor": "Microsoft",
+          "enfoque": "Identidad, seguridad y cumplimiento en Microsoft 365 y Azure",
+          "nivel": "Inicial",
+          "formato": "Examen tipo test; ruta de estudio gratuita en Microsoft Learn",
+          "precio": "Ver web de Microsoft",
+          "nota": "Útil si el entorno de trabajo es Microsoft (Entra ID).",
+          "encaje": 2,
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Security Blue Team BTL1",
+          "u": "https://www.securityblue.team/certifications/blue-team-level-1",
+          "t": "cert",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "emisor": "Security Blue Team",
+          "enfoque": "Analista de SOC: phishing, SIEM, forense y respuesta",
+          "nivel": "Inicial-intermedio",
+          "formato": "Examen práctico de 24 h sobre un incidente",
+          "precio": "Ver web",
+          "nota": "Muy práctica y alineada con el módulo.",
+          "encaje": 5,
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "CompTIA CySA+",
+          "u": "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/",
+          "t": "cert",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "emisor": "CompTIA",
+          "enfoque": "Analista de ciberseguridad: detección, vulnerabilidades y respuesta",
+          "nivel": "Intermedio",
+          "formato": "Tipo test y de desempeño",
+          "precio": "Ver web de CompTIA",
+          "nota": "El paso natural después de Security+ para el lado defensivo.",
+          "encaje": 4,
+          "alta": "2026-12-21"
         }
       ],
       "ruta": "<p><b>Itinerario sugerido para el alumnado del curso de especialización:</b></p><ol><li><b>Base</b>: Certificado de Ciberseguridad de Google (en español) o la ruta SOC Level 1 de TryHackMe.</li><li><b>Primer certificado práctico</b>: <b>TryHackMe SAL1</b> o <b>CyberDefenders CCDL1</b>, los dos muy cercanos a lo que se hace con Wazuh y Splunk en el laboratorio.</li><li><b>Siguiente nivel</b>: <b>HTB CDSA</b> o <b>CCDL2</b> (investigación, forense y threat hunting).</li><li><b>Según el perfil</b>: Security+ para el CV generalista; CISA o formación GRC para auditoría y cumplimiento; CPTS para la rama ofensiva; AWS Security Specialty para la nube.</li></ol><p class=\"sec-meta\">Precios en dólares y condiciones consultados en noviembre de 2026; cambian a menudo, así que conviene comprobarlos en la web oficial antes de comprar. La columna «Foto» indica la posición en el ranking original (1 = la mejor según su autor).</p>"
