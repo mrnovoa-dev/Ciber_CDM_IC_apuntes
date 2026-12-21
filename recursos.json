@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-21",
   "intro": "Catálogo vivo de recursos externos agrupados por temática: organismos, normativa, marcos, herramientas del laboratorio, plataformas de práctica, cursos, certificaciones, vídeos, noticias y empresas. Cada ficha indica el tipo, el idioma y las unidades del módulo con las que encaja. Se amplía a medida que aparecen recursos nuevos (marcados como <b>nuevo</b>). Usa el buscador o los filtros por tipo.",
   "aviso": "Las herramientas ofensivas, los mapas de ataques y las plataformas de hacking se usan solo con fines formativos, en el laboratorio aislado o en plataformas que lo autorizan expresamente. Nunca contra sistemas de terceros.",
   "cats": [
@@ -1085,6 +1085,204 @@
           ],
           "d": "Analiza la papelera de reciclaje de Windows.",
           "alta": "2026-12-02"
+        },
+        {
+          "n": "Herramientas de Eric Zimmerman (EZ Tools)",
+          "u": "https://ericzimmerman.github.io/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Gratuitas: EvtxECmd (eventos), RECmd y Registry Explorer (registro), MFTECmd (NTFS), PECmd (prefetch), JLECmd y LECmd (accesos recientes). Salida en CSV para la línea temporal.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Hayabusa",
+          "u": "https://github.com/Yamato-Security/hayabusa",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Aplica reglas Sigma a los registros EVTX de Windows y resume las detecciones en una línea temporal; libre.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Chainsaw",
+          "u": "https://github.com/WithSecureLabs/chainsaw",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Búsqueda rápida y reglas Sigma sobre EVTX y otros registros, desde la terminal; libre.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Timesketch",
+          "u": "https://timesketch.org/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Línea temporal colaborativa: carga la salida de Plaso y permite anotar eventos en equipo.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "AVML (Microsoft)",
+          "u": "https://github.com/microsoft/avml",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Captura la memoria de Linux sin compilar módulos del kernel (alternativa a LiME).",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "WinPmem",
+          "u": "https://github.com/Velocidex/WinPmem",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Captura la memoria de Windows; libre, mantenida por Velocidex (Velociraptor).",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "MemProcFS",
+          "u": "https://github.com/ufrisk/MemProcFS",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Monta un volcado de memoria como si fuera un sistema de ficheros: procesos, módulos y registro como carpetas.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Sysinternals (Microsoft)",
+          "u": "https://learn.microsoft.com/sysinternals/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Process Explorer, Process Monitor, Autoruns, Sigcheck, ProcDump, Handle, ListDLLs, VMMap, RAMMap: análisis en vivo de Windows. Gratuitas.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "libewf: ewfacquire, ewfverify, ewfmount",
+          "u": "https://github.com/libyal/libewf",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Crear, verificar y montar imágenes E01 desde Linux (paquete ewf-tools).",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "dc3dd y GNU ddrescue",
+          "u": "https://www.gnu.org/software/ddrescue/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "dc3dd copia con hash y registro (paquete de Debian/Ubuntu); ddrescue copia primero lo legible de un disco dañado.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Arsenal Image Mounter",
+          "u": "https://arsenalrecon.com/products/arsenal-image-mounter",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Monta imágenes forenses en Windows como discos reales (modo de solo lectura); versión gratuita con funciones limitadas.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "ALEAPP e iLEAPP",
+          "u": "https://github.com/abrignoni/ALEAPP",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Analizadores libres de extracciones de Android (ALEAPP) e iOS (iLEAPP): mensajes, ubicaciones, uso de apps.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "DB Browser for SQLite",
+          "u": "https://sqlitebrowser.org/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Abre las bases SQLite donde guardan datos los navegadores y las apps móviles; libre.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "FLOSS (Mandiant)",
+          "u": "https://github.com/mandiant/flare-floss",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Extrae cadenas ofuscadas o construidas en ejecución de un binario, más allá de strings.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "PE-bear",
+          "u": "https://github.com/hasherezade/pe-bear",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Visor libre de cabeceras y secciones de ejecutables PE de Windows.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "PEStudio (Winitor)",
+          "u": "https://www.winitor.com/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Marca rasgos sospechosos de un ejecutable sin ejecutarlo; versión gratuita limitada.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "pdfid y pdf-parser (Didier Stevens)",
+          "u": "https://blog.didierstevens.com/programs/pdf-tools/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Señalan JavaScript, acciones automáticas y objetos incrustados en un PDF; libres.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "FakeNet-NG (Mandiant)",
+          "u": "https://github.com/mandiant/flare-fakenet-ng",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Simula servicios de red (DNS, HTTP…) para ver qué intenta contactar una muestra, solo en VM aislada.",
+          "alta": "2026-12-21"
         }
       ]
     },
@@ -1092,7 +1290,7 @@
       "id": "forense-estado",
       "h": "Forense: qué herramientas están obsoletas o son de pago",
       "d": "Estado verificado en diciembre de 2026 de herramientas habituales en listas de forense.",
-      "html": "<p>Varias herramientas que circulan en listas «top» están abandonadas, retiradas o son de pago. Antes de usarlas en una práctica, comprueba su estado.</p>\n<div class=\"tbl-wrap\"><table><thead><tr><th>Herramienta</th><th>Estado</th><th>Alternativa</th></tr></thead><tbody>\n<tr><td>Cuckoo Sandbox 2.x</td><td>Sin mantenimiento; repositorio archivado en 2021</td><td>CAPEv2</td></tr>\n<tr><td>Rekall</td><td>Archivado (2020)</td><td>Volatility 3</td></tr>\n<tr><td>Mandiant Redline</td><td>Última versión 2.0 (2020); ya no se desarrolla</td><td>Volatility 3, KAPE</td></tr>\n<tr><td>DEFT Linux</td><td>Descontinuada (última 8.2)</td><td>CAINE, SIFT Workstation</td></tr>\n<tr><td>Digital Forensics Framework (DFF)</td><td>Descontinuado (última 1.3, 2013)</td><td>Autopsy</td></tr>\n<tr><td>extundelete, ext4magic</td><td>Sin mantenimiento; fallan en ext4 con 64bit o metadata_csum</td><td>PhotoRec, Sleuth Kit</td></tr>\n<tr><td>Foremost, Scalpel</td><td>Sin mantenimiento activo</td><td>PhotoRec, bulk_extractor</td></tr>\n<tr><td>TheHive</td><td>TheHive 3 y 4 archivados; TheHive 5 es de distribución comercial con licencia Community gratuita (2 usuarios, 1 organización, solicitud en el portal de StrangeBee). Cortex sí es abierto</td><td>—</td></tr>\n<tr><td>Belkasoft, Cellebrite, Magnet AXIOM, EnCase, X-Ways, BlackLight</td><td>Comerciales (BlackBag, autora de BlackLight, la compró Cellebrite en 2020)</td><td>Autopsy, Plaso</td></tr>\n<tr><td>LogRhythm</td><td>Fusionado con Exabeam en 2024; comercial</td><td>Wazuh, Security Onion</td></tr>\n</tbody></table></div>",
+      "html": "<p>Varias herramientas que circulan en listas «top» están abandonadas, retiradas o son de pago. Antes de usarlas en una práctica, comprueba su estado.</p>\n<div class=\"tbl-wrap\"><table><thead><tr><th>Herramienta</th><th>Estado</th><th>Alternativa</th></tr></thead><tbody>\n<tr><td>Cuckoo Sandbox 2.x</td><td>Sin mantenimiento; repositorio archivado en 2021</td><td>CAPEv2</td></tr>\n<tr><td>Rekall</td><td>Archivado (2020)</td><td>Volatility 3</td></tr>\n<tr><td>Mandiant Redline</td><td>Última versión 2.0 (2020); ya no se desarrolla</td><td>Volatility 3, KAPE</td></tr>\n<tr><td>DEFT Linux</td><td>Descontinuada (última 8.2)</td><td>CAINE, SIFT Workstation</td></tr>\n<tr><td>Digital Forensics Framework (DFF)</td><td>Descontinuado (última 1.3, 2013)</td><td>Autopsy</td></tr>\n<tr><td>extundelete, ext4magic</td><td>Sin mantenimiento; fallan en ext4 con 64bit o metadata_csum</td><td>PhotoRec, Sleuth Kit</td></tr>\n<tr><td>Foremost, Scalpel</td><td>Sin mantenimiento activo</td><td>PhotoRec, bulk_extractor</td></tr>\n<tr><td>TheHive</td><td>TheHive 3 y 4 archivados; TheHive 5 es de distribución comercial con licencia Community gratuita (2 usuarios, 1 organización, solicitud en el portal de StrangeBee). Cortex sí es abierto</td><td>—</td></tr>\n<tr><td>Belkasoft, Cellebrite, Magnet AXIOM, EnCase, X-Ways, BlackLight</td><td>Comerciales (BlackBag, autora de BlackLight, la compró Cellebrite en 2020)</td><td>Autopsy, Plaso</td></tr>\n<tr><td>LogRhythm</td><td>Fusionado con Exabeam en 2024; comercial</td><td>Wazuh, Security Onion</td></tr>\n<tr><td>md5deep / hashdeep</td><td>Sin versiones nuevas desde 2014</td><td>sha256sum, hash de dc3dd o ewfacquire</td></tr>\n<tr><td>Recuva, Windows File Recovery</td><td>Gratuitas, pero pensadas para el usuario: recuperan sobre el propio equipo y pueden sobrescribir pruebas</td><td>Sleuth Kit o PhotoRec sobre la imagen</td></tr>\n<tr><td>FOCA</td><td>GPL, solo Windows; repositorio sin cambios desde diciembre de 2022</td><td>ExifTool, Metagoofil</td></tr>\n<tr><td>Cellebrite PA, Oxygen, XRY, MOBILedit Forensic, R-Studio, UFS Explorer, Tableau Imager</td><td>Comerciales. Magnet ACQUIRE, Magnet RAM Capture y DumpIt son gratuitas pero propietarias; DMDE y OSForensics tienen edición gratuita limitada</td><td>ALEAPP/iLEAPP, Guymager, dc3dd, TestDisk</td></tr>\n</tbody></table></div>",
       "items": []
     },
     {
@@ -1588,9 +1786,230 @@
             "UD3"
           ],
           "d": "Extensión libre que guarda una página web completa en un único archivo HTML. Sirve para preservar evidencia de una web (por ejemplo, un sitio de phishing) tal como se vio, con su fecha, antes de que cambie o desaparezca."
+        },
+        {
+          "n": "Copernicus Browser",
+          "u": "https://browser.dataspace.copernicus.eu/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Imágenes Sentinel gratuitas (Sentinel-2: 10 m por píxel, nueva pasada cada 5 días en el ecuador). Para verificar obras, incendios o inundaciones.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "NASA Worldview",
+          "u": "https://worldview.earthdata.nasa.gov/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Imágenes diarias de satélite con capas de incendios, humo y nubes; gratis.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Google Earth Pro",
+          "u": "https://www.google.com/earth/about/versions/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Versión de escritorio gratuita con imágenes históricas y mediciones; útil para fechar cambios en un lugar.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "SunCalc",
+          "u": "https://www.suncalc.org/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Posición del sol por lugar y hora: ayuda a comprobar si la sombra de una foto encaja con la fecha que se dice.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "FOCA (ElevenPaths)",
+          "u": "https://github.com/ElevenPaths/FOCA",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Extrae metadatos (autores, rutas, impresoras) de los documentos de un dominio. Solo Windows, GPL, sin cambios desde 2022. Descarga desde el sitio: es activo; usar sobre el dominio propio.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "ZoomEye",
+          "u": "https://www.zoomeye.ai/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Buscador de dispositivos y servicios expuestos, alternativa a Shodan y FOFA.",
+          "alta": "2026-12-21"
         }
       ],
       "origen": "Incluye el tema de un reel de cyberwithjohann («5 search engines hackers use instead of Google, and what they show about your own network»); selección propia, no la lista del vídeo."
+    },
+    {
+      "id": "verificar",
+      "h": "Verificar perfiles, imágenes y estafas (cuentas falsas, deepfakes, llamadas)",
+      "d": "Para comprobar si una cuenta, una foto, una web o una llamada son lo que dicen. Método en cinco pasos: <b>1)</b> la foto, en dos o tres buscadores inversos; <b>2)</b> la historia de la cuenta (fecha de alta, cambios de nombre, subidas bruscas de seguidores); <b>3)</b> el dominio y la empresa que hay detrás; <b>4)</b> confirmar por otro canal que no haya dado el sospechoso; <b>5)</b> pedir ayuda o denunciar. Ninguna herramienta da un veredicto: una coincidencia es una pista y un detector de IA da una probabilidad. <b>No subas fotos de otras personas, y nunca de menores</b>: muchos servicios guardan lo que se les envía. En España, desde el 17-oct-2026 las llamadas comerciales solo pueden hacerse desde números que empiezan por <b>400</b>; una llamada «del banco» desde un móvil normal es motivo de sospecha.",
+      "origen": "Seleccionado y contrastado a partir del carrusel «Fake Account Detection Tools» (anastasis_king / cyberkid1987, 10 láminas, marcado como contenido de IA), adaptado a España. Comprobado el 21-dic-2026.",
+      "items": [
+        {
+          "n": "Google Lens",
+          "u": "https://lens.google/",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Búsqueda inversa de imágenes: encuentra dónde más aparece una foto de perfil. Si sale en otra cuenta con otro nombre, la cuenta es sospechosa.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "TinEye",
+          "u": "https://tineye.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Buscador inverso que ordena los resultados por fecha: sirve para ver cuándo apareció por primera vez una foto reutilizada.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Yandex Imágenes (búsqueda por imagen)",
+          "u": "https://yandex.com/images/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Suele encontrar más coincidencias de caras que otros buscadores. Es un servicio ruso: úsalo solo con imágenes de prueba o propias, nunca con fotos de personas reales del entorno.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Forensically",
+          "u": "https://29a.ch/photo-forensics/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Análisis de manipulación en el navegador: clonado, nivel de error (ELA), ruido, metadatos y credenciales C2PA. La imagen no sale de tu equipo. Sus resultados se interpretan, no prueban nada por sí solos.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Content Credentials · Verify (C2PA)",
+          "u": "https://contentcredentials.org/verify",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Lee las credenciales de contenido (estándar C2PA): quién creó o editó un archivo y si se generó con IA. Que no tenga credenciales no demuestra nada: las redes suelen borrarlas al subir la imagen.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Social Blade",
+          "u": "https://socialblade.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Historial público de seguidores de cuentas de YouTube, Instagram, TikTok o X. Un salto de miles de seguidores en un día suele indicar compra de seguidores.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "ICANN Lookup",
+          "u": "https://lookup.icann.org/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Datos de registro de un dominio (fecha de alta, registrador). Una tienda o un banco con un dominio creado hace días es una alarma; los datos del titular suelen estar ocultos por privacidad.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "BORME (Boletín Oficial del Registro Mercantil)",
+          "u": "https://www.boe.es/diario_borme/",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Comprueba que una empresa española existe: constitución, cargos y cambios de domicilio publicados en el BOE. Gratuito.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "OpenCorporates",
+          "u": "https://opencorporates.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Buscador de empresas de muchos registros mercantiles del mundo; útil cuando la web dice ser de una sociedad extranjera.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "GLEIF · buscador de LEI",
+          "u": "https://search.gleif.org/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Identificador oficial de entidades que operan en mercados financieros. Si un supuesto «broker» no tiene LEI ni registro en la CNMV, desconfía.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Google Admin Toolbox · Messageheader",
+          "u": "https://toolbox.googleapps.com/apps/messageheader/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Pega las cabeceras de un correo y ordena los saltos por los que pasó. Ayuda a ver de dónde vino un correo sospechoso; para la actividad de phishing de la UD1.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "MXToolbox · SuperTool",
+          "u": "https://mxtoolbox.com/SuperTool.aspx",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD4"
+          ],
+          "d": "Comprueba los registros SPF, DKIM y DMARC de un dominio y si aparece en listas negras. Sirve para revisar el dominio propio, no para acusar a otro.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Lista Robinson",
+          "u": "https://www.listarobinson.es/",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Lista gratuita de Adigital para no recibir publicidad de empresas con las que no tienes relación. No frena a los estafadores, que no la respetan.",
+          "alta": "2026-12-21"
+        }
+      ]
     },
     {
       "id": "privacidad",
@@ -2163,6 +2582,61 @@
           "d": "Busca un nombre de usuario en miles de sitios y genera un informe (licencia MIT). Es perfilado de una persona: solo sobre uno mismo o con autorización; hay falsos positivos.",
           "alta": "2026-12-19",
           "profe": true
+        },
+        {
+          "n": "Flightradar24",
+          "u": "https://www.flightradar24.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Vuelos por ADS-B. Filtra aeronaves a petición y muchas militares no emiten: no es una fuente completa (comparar con ADS-B Exchange).",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Ahmia",
+          "u": "https://ahmia.fi/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Buscador de servicios .onion accesible desde la web normal; filtra contenido de abuso. Solo para explicar el concepto.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Intelligence X",
+          "u": "https://intelx.io/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Buscador comercial de filtraciones, pastes y archivo histórico. Maneja datos personales de terceros: solo con base legal.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "OSINT Industries",
+          "u": "https://www.osint.industries/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Búsqueda comercial por correo o teléfono de cuentas asociadas. Perfila a personas: no se usa con el alumnado.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Social Analyzer",
+          "u": "https://github.com/qeeqbox/social-analyzer",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Busca un perfil en más de mil webs (CLI, API y web). Perfila a personas: solo con consentimiento.",
+          "alta": "2026-12-21"
         }
       ]
     },
