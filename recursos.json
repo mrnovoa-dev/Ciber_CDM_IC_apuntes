@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "intro": "Catálogo vivo de recursos externos agrupados por temática: organismos, normativa, marcos, herramientas del laboratorio, plataformas de práctica, cursos, certificaciones, vídeos, noticias y empresas. Cada ficha indica el tipo, el idioma y las unidades del módulo con las que encaja. Se amplía a medida que aparecen recursos nuevos (marcados como <b>nuevo</b>). Usa el buscador o los filtros por tipo.",
   "aviso": "Las herramientas ofensivas, los mapas de ataques y las plataformas de hacking se usan solo con fines formativos, en el laboratorio aislado o en plataformas que lo autorizan expresamente. Nunca contra sistemas de terceros.",
   "cats": [
@@ -1283,6 +1283,29 @@
           ],
           "d": "Simula servicios de red (DNS, HTTP…) para ver qué intenta contactar una muestra, solo en VM aislada.",
           "alta": "2026-12-21"
+        },
+        {
+          "n": "Sigma (reglas y sigma-cli)",
+          "u": "https://github.com/SigmaHQ/sigma",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Miles de reglas de detección abiertas en YAML y la herramienta sigma-cli para convertirlas a Splunk, Elastic, Wazuh y otros.",
+          "alta": "2026-12-22"
+        },
+        {
+          "n": "Shuffle",
+          "u": "https://shuffler.io/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "SOAR libre: automatiza respuestas (consultar reputación, abrir caso en TheHive, avisar) con flujos visuales.",
+          "alta": "2026-12-22"
         }
       ]
     },
@@ -4886,6 +4909,18 @@
           ],
           "d": "Noticias de incidentes y vulnerabilidades; úsala contrastando cada dato con la nota oficial.",
           "alta": "2026-12-07"
+        },
+        {
+          "n": "SANS Internet Storm Center",
+          "u": "https://isc.sans.edu/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Diario de analistas (handlers) con amenazas del día, más datos de sensores de ataques y un podcast diario de pocos minutos.",
+          "alta": "2026-12-22"
         }
       ]
     },
@@ -5263,6 +5298,41 @@
           "nota": "Primer paso si el objetivo es seguridad en la nube; no es una certificación de seguridad.",
           "encaje": 2,
           "alta": "2026-12-21"
+        },
+        {
+          "n": "GIAC GCIH (Certified Incident Handler)",
+          "u": "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+          "t": "cert",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "emisor": "GIAC (SANS)",
+          "enfoque": "Gestión de incidentes y técnicas de ataque habituales",
+          "nivel": "Intermedio",
+          "formato": "Examen supervisado, tipo test y prácticas (CyberLive)",
+          "precio": "Unos 999 USD el intento, sin el curso SEC504",
+          "nota": "Muy valorada; normalmente la paga la empresa.",
+          "encaje": 4,
+          "alta": "2026-12-22"
+        },
+        {
+          "n": "Cisco CCNA Cybersecurity (antes CyberOps Associate)",
+          "u": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/index.html",
+          "t": "cert",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "emisor": "Cisco",
+          "enfoque": "Operaciones de seguridad: monitorización, análisis y respuesta",
+          "nivel": "Inicial",
+          "formato": "Examen 200-201 tipo test",
+          "precio": "Ver web de Cisco",
+          "nota": "Nombre actual desde febrero de 2026; antes, Cybersecurity Associate y CyberOps Associate.",
+          "encaje": 3,
+          "alta": "2026-12-22"
         }
       ],
       "ruta": "<p><b>Itinerario sugerido para el alumnado del curso de especialización:</b></p><ol><li><b>Base</b>: Certificado de Ciberseguridad de Google (en español) o la ruta SOC Level 1 de TryHackMe.</li><li><b>Primer certificado práctico</b>: <b>TryHackMe SAL1</b> o <b>CyberDefenders CCDL1</b>, los dos muy cercanos a lo que se hace con Wazuh y Splunk en el laboratorio.</li><li><b>Siguiente nivel</b>: <b>HTB CDSA</b> o <b>CCDL2</b> (investigación, forense y threat hunting).</li><li><b>Según el perfil</b>: Security+ para el CV generalista; CISA o formación GRC para auditoría y cumplimiento; CPTS para la rama ofensiva; AWS Security Specialty para la nube.</li></ol><p class=\"sec-meta\">Precios en dólares y condiciones consultados en noviembre de 2026; cambian a menudo, así que conviene comprobarlos en la web oficial antes de comprar. La columna «Foto» indica la posición en el ranking original (1 = la mejor según su autor).</p>"
