@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "intro": "Catálogo vivo de recursos externos agrupados por temática: organismos, normativa, marcos, herramientas del laboratorio, plataformas de práctica, cursos, certificaciones, vídeos, noticias y empresas. Cada ficha indica el tipo, el idioma y las unidades del módulo con las que encaja. Se amplía a medida que aparecen recursos nuevos (marcados como <b>nuevo</b>). Usa el buscador o los filtros por tipo.",
   "aviso": "Las herramientas ofensivas, los mapas de ataques y las plataformas de hacking se usan solo con fines formativos, en el laboratorio aislado o en plataformas que lo autorizan expresamente. Nunca contra sistemas de terceros.",
   "cats": [
@@ -4921,6 +4921,17 @@
           ],
           "d": "Diario de analistas (handlers) con amenazas del día, más datos de sensores de ataques y un podcast diario de pocos minutos.",
           "alta": "2026-12-22"
+        },
+        {
+          "n": "Google · Gemini Titanium, modelo de ciberdefensa (anuncio)",
+          "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Presentación del modelo de IA de Google para descubrir y parchear vulnerabilidades, con acceso solo para organizaciones aprobadas (Fairwind Beacon). Cifras del fabricante; lectura crítica en el tema 17.",
+          "alta": "2026-12-23"
         }
       ]
     },
