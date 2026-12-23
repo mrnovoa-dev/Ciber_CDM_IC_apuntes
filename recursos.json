@@ -5344,6 +5344,60 @@
           "nota": "Nombre actual desde febrero de 2026; antes, Cybersecurity Associate y CyberOps Associate.",
           "encaje": 3,
           "alta": "2026-12-22"
+        },
+        {
+          "n": "INE eJPT · Junior Penetration Tester",
+          "u": "https://ine.com/security/certifications/ejpt-certification",
+          "t": "cert",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "emisor": "INE Security",
+          "enfoque": "Pentesting de iniciación (ofensivo)",
+          "nivel": "Inicial",
+          "formato": "Laboratorio práctico de 48 h (45 preguntas desde marzo de 2026)",
+          "precio": "≈ 249 USD con 3 meses de formación INE",
+          "nota": "Ofensiva: útil para entender al atacante; en este módulo pesa más la ruta defensiva.",
+          "encaje": 2,
+          "alta": "2026-12-23"
+        },
+        {
+          "n": "OffSec OSCP / OSCP+ (PEN-200)",
+          "u": "https://www.offsec.com/courses/pen-200/",
+          "t": "cert",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "emisor": "OffSec",
+          "enfoque": "Pentesting práctico, incluido Active Directory",
+          "nivel": "Intermedio-avanzado",
+          "formato": "Examen práctico supervisado",
+          "precio": "Desde ≈ 1 749 USD (curso + 90 días + 1 intento)",
+          "nota": "La OSCP no caduca; la marca OSCP+ dura 3 años y se renueva.",
+          "encaje": 1,
+          "alta": "2026-12-23"
+        },
+        {
+          "n": "ISC2 CISSP",
+          "u": "https://www.isc2.org/certifications/cissp",
+          "t": "cert",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD5"
+          ],
+          "emisor": "ISC2",
+          "enfoque": "Gestión y arquitectura de seguridad (8 dominios)",
+          "nivel": "Avanzado",
+          "formato": "Examen adaptativo tipo test",
+          "precio": "≈ 749 USD",
+          "nota": "Exige 5 años de experiencia en 2 dominios; sin ella, se aprueba como Associate of ISC2 y hay 6 años para reunirla. No es para empezar.",
+          "encaje": 1,
+          "alta": "2026-12-23"
         }
       ],
       "ruta": "<p><b>Itinerario sugerido para el alumnado del curso de especialización:</b></p><ol><li><b>Base</b>: Certificado de Ciberseguridad de Google (en español) o la ruta SOC Level 1 de TryHackMe.</li><li><b>Primer certificado práctico</b>: <b>TryHackMe SAL1</b> o <b>CyberDefenders CCDL1</b>, los dos muy cercanos a lo que se hace con Wazuh y Splunk en el laboratorio.</li><li><b>Siguiente nivel</b>: <b>HTB CDSA</b> o <b>CCDL2</b> (investigación, forense y threat hunting).</li><li><b>Según el perfil</b>: Security+ para el CV generalista; CISA o formación GRC para auditoría y cumplimiento; CPTS para la rama ofensiva; AWS Security Specialty para la nube.</li></ol><p class=\"sec-meta\">Precios en dólares y condiciones consultados en noviembre de 2026; cambian a menudo, así que conviene comprobarlos en la web oficial antes de comprar. La columna «Foto» indica la posición en el ranking original (1 = la mejor según su autor).</p>"
