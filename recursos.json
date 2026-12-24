@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "intro": "Catálogo vivo de recursos externos agrupados por temática: organismos, normativa, marcos, herramientas del laboratorio, plataformas de práctica, cursos, certificaciones, vídeos, noticias y empresas. Cada ficha indica el tipo, el idioma y las unidades del módulo con las que encaja. Se amplía a medida que aparecen recursos nuevos (marcados como <b>nuevo</b>). Usa el buscador o los filtros por tipo.",
   "aviso": "Las herramientas ofensivas, los mapas de ataques y las plataformas de hacking se usan solo con fines formativos, en el laboratorio aislado o en plataformas que lo autorizan expresamente. Nunca contra sistemas de terceros.",
   "cats": [
@@ -3581,6 +3581,41 @@
             "UD2"
           ],
           "d": "Vagrantfile y scripts de aprovisionamiento del escenario de prácticas."
+        },
+        {
+          "n": "awesome-soc",
+          "u": "https://github.com/cyb3rxp/awesome-soc",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Base de conocimiento para montar, operar y madurar un SOC (y un CSIRT): métricas, procedimientos, automatización.",
+          "alta": "2026-12-24"
+        },
+        {
+          "n": "EVTX-ATTACK-SAMPLES",
+          "u": "https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD4"
+          ],
+          "d": "Unos 200 registros de eventos de Windows (.evtx) de técnicas de ataque, ordenados por ATT&CK. Para probar reglas en el SIEM del laboratorio (GPL-3.0).",
+          "alta": "2026-12-24"
+        },
+        {
+          "n": "ThreatHunter-Playbook",
+          "u": "https://github.com/OTRF/ThreatHunter-Playbook",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Cacerías de amenazas documentadas en cuadernos Jupyter con datos grabados (MIT).",
+          "alta": "2026-12-24"
         }
       ]
     },
@@ -4006,12 +4041,12 @@
           "d": "Laboratorios gratuitos de vulnerabilidades web."
         },
         {
-          "n": "picoCTF",
-          "u": "https://picoctf.org/",
+          "n": "CyLab Security Academy (antes picoCTF)",
+          "u": "https://learn.cylabacademy.org/",
           "t": "plataforma",
           "l": "EN",
           "ud": [],
-          "d": "CTF gratuito para iniciarse (Carnegie Mellon).",
+          "d": "CTF gratuito de Carnegie Mellon con retos por nivel (web, forense, cripto…). Cambió de nombre en mayo de 2026; las cuentas antiguas siguen valiendo. Edad mínima 13 años.",
           "alta": "2026-11-26"
         },
         {
