@@ -2908,6 +2908,39 @@
           ],
           "d": "Base de avisos de seguridad de GitHub sobre paquetes y dependencias, complementaria al programa CVE.",
           "alta": "2026-12-19"
+        },
+        {
+          "n": "Semgrep",
+          "u": "https://github.com/semgrep/semgrep",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Análisis estático de código con reglas legibles; se integra en GitHub Actions para revisar cada cambio.",
+          "alta": "2026-12-25"
+        },
+        {
+          "n": "Gitleaks",
+          "u": "https://github.com/gitleaks/gitleaks",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Busca contraseñas, tokens y claves en un repositorio Git y en su historial; útil antes de cada subida y en la canalización.",
+          "alta": "2026-12-25"
+        },
+        {
+          "n": "Trivy",
+          "u": "https://github.com/aquasecurity/trivy",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Escáner de vulnerabilidades y malas configuraciones en imágenes de contenedor, dependencias, IaC y Kubernetes.",
+          "alta": "2026-12-25"
         }
       ]
     },
