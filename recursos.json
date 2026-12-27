@@ -839,6 +839,30 @@
           ],
           "d": "Ruta gratuita de Microsoft Learn sobre SIEM en la nube. Para practicar hace falta una cuenta de Azure (hay prueba gratuita).",
           "alta": "2026-12-25"
+        },
+        {
+          "n": "GTFOBins",
+          "u": "https://gtfobins.github.io/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Catálogo de binarios de Unix que, mal usados, permiten saltarse restricciones o escalar privilegios. En defensa: ideas de detección y lista de qué no dejar con SUID o sudo.",
+          "alta": "2026-12-27"
+        },
+        {
+          "n": "LOLBAS",
+          "u": "https://lolbas-project.github.io/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Binarios, scripts y librerías de Windows que los atacantes reutilizan (certutil, mshta, rundll32…), con su técnica ATT&CK y referencias de detección.",
+          "alta": "2026-12-27"
         }
       ]
     },
@@ -3593,8 +3617,39 @@
           ],
           "d": "Cursos gratuitos de LLM, agentes, visión y más. Enseñan a construir con IA, no a asegurarla.",
           "alta": "2026-12-25"
+        },
+        {
+          "n": "«Hacking IA: Jailbreak, Prompt Injection, Hallucinations & Unalignment» (Chema Alonso y colaboradores)",
+          "u": "https://0xword.com/es/libros/251-hacking-ia-jailbreak-prompt-injection-hallucinations-unalignment.html",
+          "t": "libro",
+          "l": "ES",
+          "ud": [
+            "UD1",
+            "UD2",
+            "UD3",
+            "UD4"
+          ],
+          "d": "La IA como superficie de ataque: cómo se engaña a un modelo y cómo se intenta impedir, con los proyectos de OWASP sobre IA y capítulos de guardarraíles y defensa. Nivel medio-alto. 0xWord, 2026, 342 págs., 28 €, ISBN 978-84-09-77993-2.",
+          "alta": "2026-12-27"
+        },
+        {
+          "n": "«Hacking & Pentesting con Inteligencia Artificial» (P. González, F. Ramírez, R. Troncoso, J. del Pino y Chema Alonso)",
+          "u": "https://0xword.com/es/libros/245-hacking-pentesting-con-inteligencia-artificial.html",
+          "t": "libro",
+          "l": "ES",
+          "ud": [],
+          "d": "La IA como herramienta del pentester: búsqueda de fallos, agentes, MCP y análisis de imágenes. Ampliación de enfoque ofensivo; practicar solo en el laboratorio. 0xWord, 2025, 298 págs., 28 €, ISBN 978-84-09-70056-1.",
+          "alta": "2026-12-27"
         }
       ]
+    },
+    {
+      "id": "libros-ia-profe",
+      "h": "«Hacking IA» por unidades (solo profesorado)",
+      "d": "Qué apartados del libro de Chema Alonso encajan en cada unidad del módulo.",
+      "html": "<div class=\"tbl-wrap\"><table><thead><tr><th>Unidad</th><th>Apartado</th><th>Página</th><th>Uso en clase</th></tr></thead><tbody><tr><td>UD1</td><td>Alucinación de URL que lleva a phishing</td><td>142</td><td>Concienciación: comprobar los enlaces que da un asistente</td></tr><tr><td>UD2</td><td>Inyección indirecta en GitLab Duo</td><td>31</td><td>Comparar con EchoLeak y con la inyección vía log</td></tr><tr><td>UD3</td><td>Alucinación de paquetes que lleva a instalar malware</td><td>137</td><td>Investigar el origen de una dependencia maliciosa</td></tr><tr><td>UD4</td><td>Tríada letal y Regla de 2</td><td>229</td><td>Mínimo privilegio para agentes</td></tr><tr><td>UD4</td><td>Guardarraíles; hardening y defensas</td><td>233 y 255</td><td>Medidas de protección y sus límites</td></tr></tbody></table></div><p>Selección hecha a partir del índice publicado por la editorial, sin haber leído el libro completo: revisa cada apartado antes de llevarlo al aula.</p>",
+      "items": [],
+      "profe": true
     },
     {
       "id": "prompts-llm",
@@ -4111,6 +4166,17 @@
           ],
           "d": "Autoridad de certificación gratuita y automática (ACME); sus certificados duran 90 días.",
           "alta": "2026-12-26"
+        },
+        {
+          "n": "PortSwigger · Cross-site scripting cheat sheet",
+          "u": "https://portswigger.net/web-security/cross-site-scripting/cheat-sheet",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Vectores de XSS por evento, etiqueta y navegador. Útil para probar filtros y la CSP de una aplicación propia o de laboratorio; nunca contra webs ajenas.",
+          "alta": "2026-12-27"
         }
       ]
     },
@@ -4476,6 +4542,29 @@
           "d": "Salas gratuitas con una máquina Linux en el navegador: navegación, permisos, procesos, SSH y cron.",
           "dest": "",
           "alta": "2026-12-21"
+        },
+        {
+          "n": "CryptoHack",
+          "u": "https://cryptohack.org/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Retos de criptografía (codificación, XOR, RSA, curvas elípticas) a modo de CTF; gratis, requiere registro.",
+          "alta": "2026-12-27"
+        },
+        {
+          "n": "VulnHub",
+          "u": "https://www.vulnhub.com/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Catálogo gratuito de máquinas virtuales deliberadamente vulnerables para descargar y atacar en el propio VirtualBox, sin conexión VPN. Propiedad de OffSec desde 2020.",
+          "alta": "2026-12-27"
         }
       ]
     },
@@ -4827,7 +4916,7 @@
             "UD3",
             "UD4"
           ],
-          "d": "Curso en vídeo gratuito de preparación de Security+ (SY0-701): 121 vídeos (~15 h) en 5 dominios — conceptos, amenazas y mitigaciones, arquitectura, operaciones y gobierno. Buena base amplia de ciberseguridad. Estado dic. 2026: ya existe también la V8 (SY0-801).",
+          "d": "Curso en vídeo gratuito de preparación de Security+ (SY0-701): 121 vídeos (~15 h) en 5 dominios — conceptos, amenazas y mitigaciones, arquitectura, operaciones y gobierno. Buena base amplia de ciberseguridad. Estado dic. 2026: la V8 (SY0-801) existe desde el 17-nov-2026 y el examen SY0-701 se retira el 11-jun-2027 en inglés (13-ago-2027 en español).",
           "alta": "2026-12-09"
         },
         {
@@ -4984,6 +5073,18 @@
             "UD4"
           ],
           "d": "Curso gratuito de la Universidad Estatal de Arizona sobre funcionamiento de programas, memoria y explotación, con retos en el navegador.",
+          "alta": "2026-12-27"
+        },
+        {
+          "n": "MIT · 6.858 Computer Systems Security (OCW, 2014)",
+          "u": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/",
+          "t": "curso",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "d": "Curso de posgrado del MIT (Nickolai Zeldovich) con vídeos, apuntes, laboratorios y exámenes, licencia CC BY-NC-SA. De 2014: muy bueno para fundamentos, ejemplos algo antiguos. Nivel avanzado.",
           "alta": "2026-12-27"
         }
       ]
