@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-27",
   "intro": "Catálogo vivo de recursos externos agrupados por temática: organismos, normativa, marcos, herramientas del laboratorio, plataformas de práctica, cursos, certificaciones, vídeos, noticias y empresas. Cada ficha indica el tipo, el idioma y las unidades del módulo con las que encaja. Se amplía a medida que aparecen recursos nuevos (marcados como <b>nuevo</b>). Usa el buscador o los filtros por tipo.",
   "aviso": "Las herramientas ofensivas, los mapas de ataques y las plataformas de hacking se usan solo con fines formativos, en el laboratorio aislado o en plataformas que lo autorizan expresamente. Nunca contra sistemas de terceros.",
   "cats": [
@@ -426,6 +426,17 @@
           ],
           "d": "Catálogo gratuito de más de 1.400 controles que enlaza más de 200 marcos. Licencia CC BY-ND: usable, no adaptable.",
           "alta": "2026-12-25"
+        },
+        {
+          "n": "NIST CSRC · Glosario",
+          "u": "https://csrc.nist.gov/glossary",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Definiciones oficiales de miles de términos (HSM, PKI, FIM…), con la publicación de la que salen.",
+          "alta": "2026-12-26"
         }
       ]
     },
@@ -4089,6 +4100,17 @@
           ],
           "d": "Lista de los diez riesgos más graves en APIs (edición 2023, la última). La primera, BOLA, es la versión en APIs del IDOR.",
           "alta": "2026-12-19"
+        },
+        {
+          "n": "Let's Encrypt",
+          "u": "https://letsencrypt.org/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Autoridad de certificación gratuita y automática (ACME); sus certificados duran 90 días.",
+          "alta": "2026-12-26"
         }
       ]
     },
@@ -4929,6 +4951,40 @@
           ],
           "d": "El tutorial de la documentación oficial, traducido: tipos, funciones, ficheros, módulos y entornos virtuales.",
           "alta": "2026-12-21"
+        },
+        {
+          "n": "«Computer Networks» (Tanenbaum, Feamster y Wetherall, 6.ª ed.)",
+          "u": "https://www.pearson.com/en-us/subject-catalog/p/computer-networks/P200000003188",
+          "t": "libro",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "El clásico de redes, actualizado en 2021 (5G, QUIC, seguridad reescrita). La traducción más común al castellano es la 5.ª, de 2012.",
+          "alta": "2026-12-27"
+        },
+        {
+          "n": "«Hacking: The Art of Exploitation» (Jon Erickson, 2.ª ed.)",
+          "u": "https://nostarch.com/hacking2.htm",
+          "t": "libro",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Memoria, pila y desbordamientos explicados desde C. De 2008: 32 bits y sin protecciones modernas; para entender la idea.",
+          "alta": "2026-12-27"
+        },
+        {
+          "n": "pwn.college",
+          "u": "https://pwn.college/",
+          "t": "curso",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Curso gratuito de la Universidad Estatal de Arizona sobre funcionamiento de programas, memoria y explotación, con retos en el navegador.",
+          "alta": "2026-12-27"
         }
       ]
     },
