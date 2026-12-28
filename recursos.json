@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "intro": "Catálogo vivo de recursos externos agrupados por temática: organismos, normativa, marcos, herramientas del laboratorio, plataformas de práctica, cursos, certificaciones, vídeos, noticias y empresas. Cada ficha indica el tipo, el idioma y las unidades del módulo con las que encaja. Se amplía a medida que aparecen recursos nuevos (marcados como <b>nuevo</b>). Usa el buscador o los filtros por tipo.",
   "aviso": "Las herramientas ofensivas, los mapas de ataques y las plataformas de hacking se usan solo con fines formativos, en el laboratorio aislado o en plataformas que lo autorizan expresamente. Nunca contra sistemas de terceros.",
   "cats": [
@@ -3317,6 +3317,18 @@
           ],
           "d": "Cursos y laboratorios de Google Cloud con créditos; hay 35 créditos mensuales sin coste en la comunidad Innovators.",
           "alta": "2026-12-25"
+        },
+        {
+          "n": "Microsoft Entra · licencias (qué trae Entra ID Free)",
+          "u": "https://learn.microsoft.com/entra/fundamentals/licensing",
+          "t": "doc",
+          "l": "ES",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Qué funciones de identidad trae cada licencia. Con Entra ID Free (incluido en una cuenta de Azure) se practican usuarios, grupos, SSO básico y MFA con los valores de seguridad predeterminados; el acceso condicional exige P1.",
+          "alta": "2026-12-28"
         }
       ]
     },
@@ -3640,6 +3652,106 @@
           "ud": [],
           "d": "La IA como herramienta del pentester: búsqueda de fallos, agentes, MCP y análisis de imágenes. Ampliación de enfoque ofensivo; practicar solo en el laboratorio. 0xWord, 2025, 298 págs., 28 €, ISBN 978-84-09-70056-1.",
           "alta": "2026-12-27"
+        },
+        {
+          "n": "OWASP Top 10 para aplicaciones agénticas (2026)",
+          "u": "https://genai.owasp.org/ai-security-initiative/top-10-for-agentic-applications/",
+          "t": "marco",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Diez riesgos de los agentes de IA, ASI01 a ASI10. Publicado en diciembre de 2025.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "OWASP Machine Learning Security Top 10",
+          "u": "https://owasp.org/www-project-machine-learning-security-top-10/",
+          "t": "marco",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "profe": true,
+          "d": "Riesgos del aprendizaje automático clásico (clasificadores, detectores). Edición de 2023, en borrador.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "OWASP AIVSS",
+          "u": "https://aivss.owasp.org/",
+          "t": "marco",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Puntuación de gravedad para fallos en agentes, junto a CVSS v4.0. Comprobar la versión vigente.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "Purple Llama (Meta)",
+          "u": "https://github.com/meta-llama/PurpleLlama",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Guardarraíles abiertos (Prompt Guard, Llama Guard, CodeShield, LlamaFirewall) y el banco de pruebas CyberSecEval.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "Meta · Agents Rule of Two",
+          "u": "https://ai.meta.com/blog/practical-ai-agent-security/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Regla de diseño: un agente sin supervisión cumple como mucho dos de tres propiedades de riesgo.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "CyberSecEval · documentación",
+          "u": "https://meta-llama.github.io/PurpleLlama/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Banco de pruebas de seguridad para modelos. Guía de uso propia en Ampliación · Seguridad de los sistemas de IA.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "RFC 9700 · Seguridad en OAuth 2.0",
+          "u": "https://www.rfc-editor.org/rfc/rfc9700.html",
+          "t": "marco",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Buenas prácticas vigentes: dirección de retorno exacta, PKCE y tokens limitados.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "C2PA · Credenciales de contenido",
+          "u": "https://c2pa.org/",
+          "t": "marco",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "profe": true,
+          "d": "Estándar abierto para firmar el origen y los cambios de imágenes y vídeos.",
+          "alta": "2026-12-28"
         }
       ]
     },
@@ -3647,9 +3759,112 @@
       "id": "libros-ia-profe",
       "h": "«Hacking IA» por unidades (solo profesorado)",
       "d": "Qué apartados del libro de Chema Alonso encajan en cada unidad del módulo.",
-      "html": "<div class=\"tbl-wrap\"><table><thead><tr><th>Unidad</th><th>Apartado</th><th>Página</th><th>Uso en clase</th></tr></thead><tbody><tr><td>UD1</td><td>Alucinación de URL que lleva a phishing</td><td>142</td><td>Concienciación: comprobar los enlaces que da un asistente</td></tr><tr><td>UD2</td><td>Inyección indirecta en GitLab Duo</td><td>31</td><td>Comparar con EchoLeak y con la inyección vía log</td></tr><tr><td>UD3</td><td>Alucinación de paquetes que lleva a instalar malware</td><td>137</td><td>Investigar el origen de una dependencia maliciosa</td></tr><tr><td>UD4</td><td>Tríada letal y Regla de 2</td><td>229</td><td>Mínimo privilegio para agentes</td></tr><tr><td>UD4</td><td>Guardarraíles; hardening y defensas</td><td>233 y 255</td><td>Medidas de protección y sus límites</td></tr></tbody></table></div><p>Selección hecha a partir del índice publicado por la editorial, sin haber leído el libro completo: revisa cada apartado antes de llevarlo al aula.</p>",
+      "html": "<div class=\"tbl-wrap\"><table><thead><tr><th>Unidad</th><th>Apartado</th><th>Página</th><th>Uso en clase</th></tr></thead><tbody><tr><td>UD1</td><td>Alucinación de URL que lleva a phishing</td><td>142</td><td>Concienciación: comprobar los enlaces que da un asistente</td></tr><tr><td>UD2</td><td>Inyección indirecta en GitLab Duo</td><td>31</td><td>Comparar con EchoLeak y con la inyección vía log</td></tr><tr><td>UD3</td><td>Alucinación de paquetes que lleva a instalar malware</td><td>137</td><td>Investigar el origen de una dependencia maliciosa</td></tr><tr><td>UD4</td><td>Tríada letal y Regla de 2</td><td>229</td><td>Mínimo privilegio para agentes</td></tr><tr><td>UD4</td><td>Guardarraíles; hardening y defensas</td><td>233 y 255</td><td>Medidas de protección y sus límites</td></tr></tbody></table></div><p>Las páginas son de la edición en español, según el índice de la editorial. En la edición inglesa: alucinación de URL, 136; GitLab Duo, 30 (y más detalle en el apartado que empieza en la 183); paquetes, 132; tríada letal y Regla de 2, 223; guardarraíles, 227; fortificación, 249.</p><p><b>Actualizado el 28/12/2026:</b> leída completa la edición inglesa. Lo aprovechable, puesto al día, está en <a href=\"#segia\">Seguridad de los sistemas de IA</a>, y los puntos que conviene corregir antes de usarlo en clase, en la <a href=\"#segia-12\">revisión crítica</a>.</p>",
       "items": [],
       "profe": true
+    },
+    {
+      "id": "blog-lado-mal",
+      "h": "Reseña: el blog de Chema Alonso, «Un informático en el lado del mal» (solo profesorado)",
+      "profe": true,
+      "d": "Qué aporta el blog, cómo leerlo y qué entradas sobre seguridad de la IA encajan en el módulo.",
+      "html": "<p><b>Qué es.</b> El blog personal de Chema Alonso, en español y con publicación muy frecuente. En 2026 dedica buena parte de las entradas a la seguridad de la IA: resume artículos científicos y pruebas de concepto, con capturas y enlaces al original.</p>\n<p><b>Por qué interesa.</b> Es una forma rápida de enterarse en español de un ataque nuevo y de llegar al artículo que lo describe. Varias entradas tratan los mismos casos que el libro «Hacking IA», así que sirve para actualizarlo.</p>\n<p><b>Cómo leerlo.</b> Es una fuente <b>secundaria y de opinión</b>, con titulares llamativos y promoción de sus libros y de productos cercanos al autor. Para clase: leer la entrada, abrir la fuente original y citar esa.</p>\n<h4>Entrada destacada: Akvan, un gusano con la IA repartida (27/12/2026)</h4>\n<p>Explica un trabajo de investigación que divide un modelo de lenguaje entre muchos dispositivos infectados de poca potencia. Así desaparecen los puntos débiles de los gusanos con IA anteriores: el servidor central y la necesidad de equipos potentes.</p>\n<div class=\"tbl-wrap\"><table><thead><tr><th>Lo que cuenta la entrada</th><th>Lo que dice el artículo original</th></tr></thead><tbody>\n<tr><td>Multiplicar por diez los infectados llevaría unos 30 segundos</td><td>El artículo lo afirma, pero no encontramos la medición que lo respalda en la parte consultada</td></tr>\n<tr><td>Es un prototipo, no un gusano suelto en internet</td><td>Correcto: laboratorio aislado, casi todo en contenedores; el montaje físico tenía once dispositivos</td></tr>\n<tr><td>Dificulta la defensa al no haber un objetivo que bloquear</td><td>Los autores lo argumentan y proponen líneas de defensa <b>sin probar</b></td></tr></tbody></table></div>\n<p><b>Uso en clase (UD3 y UD4, una sesión):</b> una pareja lee la entrada y otra el resumen del artículo. Juntas separan lo medido, lo simulado y lo supuesto, y proponen tres medidas de segmentación para los dispositivos IoT de TecnoMariña. El análisis está en <a href=\"#segia-7\">Inyección indirecta y gusanos con IA</a>. No se reproduce el ataque.</p>",
+      "items": [
+        {
+          "n": "Un informático en el lado del mal (portada)",
+          "u": "https://www.elladodelmal.com/",
+          "t": "noticias",
+          "l": "ES",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Blog de Chema Alonso: seguridad, IA y hacking. Fuente secundaria; seguir siempre el enlace al original.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "Akvan: una red neuronal de LLM distribuida para crear gusanos",
+          "u": "https://www.elladodelmal.com/2026/12/akvan-como-crear-una-red-neuronal-de.html",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "d": "27/12/2026. Gusano experimental que reparte el modelo entre dispositivos IoT. Leer junto al artículo.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "Akvan · artículo original (arXiv 2612.24445)",
+          "u": "https://arxiv.org/abs/2612.24445",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "d": "Fuente primaria, 16/12/2026. Prepublicación; omite detalles técnicos por motivos éticos.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "ZombieAgent: un gusano para agentes de ChatGPT",
+          "u": "https://www.elladodelmal.com/2026/01/zombieagent-como-crear-un-gusano-que.html",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "11/01/2026. Entrada, exfiltración, persistencia y propagación. Lo descubrió Radware; OpenAI lo corrigió en diciembre de 2025.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "Ataques fragmentados en varias superficies contra agentes",
+          "u": "https://www.elladodelmal.com/2026/12/multi-surface-fragmented-attacks-contra.html",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD2",
+            "UD4"
+          ],
+          "d": "08/12/2026. Una orden repartida entre memoria, documentos y herramientas pasa donde cada parte por separado no pasaba.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "Zero Trust para agentes de IA",
+          "u": "https://www.elladodelmal.com/2026/06/despliegue-zero-trust-para-agentes-ia.html",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD4"
+          ],
+          "d": "01/06/2026. Comenta una guía de Anthropic: identidad, mínimo privilegio, observabilidad y radio de impacto.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "Lockdown Mode de OpenAI contra la exfiltración",
+          "u": "https://www.elladodelmal.com/2026/06/openai-lockdown-mode-para-luchar-contra.html",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD4"
+          ],
+          "d": "08/06/2026. No evita la inyección: corta la salida de datos. Buen ejemplo de la Regla de dos.",
+          "alta": "2026-12-28"
+        },
+        {
+          "n": "La IA dispara el número de vulnerabilidades publicadas",
+          "u": "https://www.elladodelmal.com/2026/12/como-la-inteligencia-artificial-ha.html",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "09/12/2026. Recuento sobre NVD (141 CVE que citan prompt injection). No detalla la consulta: buen ejercicio de lectura crítica de datos.",
+          "alta": "2026-12-28"
+        }
+      ]
     },
     {
       "id": "prompts-llm",
