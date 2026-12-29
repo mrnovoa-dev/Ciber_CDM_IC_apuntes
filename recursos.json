@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "intro": "Catálogo vivo de recursos externos agrupados por temática: organismos, normativa, marcos, herramientas del laboratorio, plataformas de práctica, cursos, certificaciones, vídeos, noticias y empresas. Cada ficha indica el tipo, el idioma y las unidades del módulo con las que encaja. Se amplía a medida que aparecen recursos nuevos (marcados como <b>nuevo</b>). Usa el buscador o los filtros por tipo.",
   "aviso": "Las herramientas ofensivas, los mapas de ataques y las plataformas de hacking se usan solo con fines formativos, en el laboratorio aislado o en plataformas que lo autorizan expresamente. Nunca contra sistemas de terceros.",
   "cats": [
@@ -307,6 +307,50 @@
             "UD3"
           ],
           "d": "Estándar abierto de verificación de seguridad de aplicaciones web (OWASP, mayo 2025; CC BY-SA). A diferencia del Top 10 (riesgos más comunes), es una lista completa de requisitos comprobables en tres niveles acumulativos (L1 básico, L2, L3); sirve de checklist para verificar una app o pedirla en un contrato."
+        },
+        {
+          "n": "OWASP MASVS (seguridad móvil)",
+          "u": "https://owasp.org/www-project-mobile-application-security/",
+          "t": "norma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "profe": true,
+          "d": "Estándar de verificación de seguridad para apps móviles (OWASP, flagship, CC): el equivalente del ASVS pero para Android/iOS, dentro del proyecto MAS (MASVS + guía de pruebas MASTG). Tangencial a incidentes; de apoyo si el grupo trabaja seguridad móvil."
+        },
+        {
+          "n": "NIST NICE · marco de competencias",
+          "u": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center",
+          "t": "norma",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "profe": true,
+          "d": "Marco del NIST que describe los roles, tareas y competencias de la fuerza laboral de ciberseguridad (analista SOC, respuesta a incidentes, forense…). Útil para situar perfiles profesionales; la orientación de carrera del alumnado ya está en el itinerario de aprendizaje."
+        },
+        {
+          "n": "CISA · Cross-Sector Performance Goals (CPG)",
+          "u": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
+          "t": "norma",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "profe": true,
+          "d": "Línea base voluntaria de CISA para infraestructuras críticas, alineada con el NIST CSF y agrupada en pocas categorías (cuentas, dispositivos, datos, gobernanza…). Pensada para EE. UU.; en España el referente equivalente es el ENS, y la higiene básica ya la cubren los CIS Controls (IG1)."
+        },
+        {
+          "n": "Criptografía post-cuántica (NIST FIPS 203/204/205)",
+          "u": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+          "t": "norma",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "profe": true,
+          "d": "Primeros estándares del NIST resistentes a ordenadores cuánticos (ago. 2024): FIPS 203 (ML-KEM, intercambio de claves), 204 (ML-DSA) y 205 (SLH-DSA, firma). CISA/NSA/NIST recomiendan empezar por un inventario criptográfico. Prospectivo: contexto, no contenido evaluable del módulo."
         },
         {
           "n": "CIS Controls v8.1 (español)",
@@ -1402,6 +1446,18 @@
           "alta": "2026-11-27"
         },
         {
+          "n": "4b · PMAT-labs (muestras reales del curso)",
+          "u": "https://github.com/HuskyHacks/PMAT-labs",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Laboratorios gratuitos del curso PMAT: muestras de malware vivo (algunas reales) en zip con contraseña, retos con respuestas y plantilla de informe. Exigen FLARE-VM y un entorno que se pueda revertir; descargarlos implica aceptar su EULA. Solo con supervisión y en VM aislada sin red.",
+          "alta": "2026-11-27",
+          "profe": true
+        },
+        {
           "n": "5 · Max Kersten · Binary Analysis Course",
           "u": "https://maxkersten.nl/binary-analysis-course/",
           "t": "curso",
@@ -2373,6 +2429,410 @@
       ]
     },
     {
+      "id": "osint-profe",
+      "profe": true,
+      "h": "OSINT sobre personas, vigilancia y herramientas sin verificar (solo profesorado)",
+      "d": "Recursos del reto Hackavis que no se publican para el alumnado: localizan o identifican a personas, exponen sistemas o ficheros de terceros, o no están verificados. Sirven para explicar riesgos, el RGPD y la ética del OSINT; no se usan sobre personas reales sin base legal.",
+      "origen": "Seleccionado del reto de herramientas Hackavis (privacidad, OPSEC y anti-vigilancia).",
+      "items": [
+        {
+          "n": "FaceCheck.ID",
+          "u": "https://facecheck.id/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Búsqueda por reconocimiento facial: dónde aparece una cara en Internet (alternativa: PimEyes). No son de código abierto. Ejemplo de riesgo para la privacidad. ⚠️ Pendiente de verificar antes de usarla en clase.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Epieos",
+          "u": "https://epieos.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "A partir de un correo, cuentas asociadas, nombre, foto y filtraciones.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "PhoneInfoga",
+          "u": "https://github.com/sundowndev/phoneinfoga",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Información pública asociada a un número de teléfono.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "DGT · informe de vehículo",
+          "u": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/informe-de-un-vehiculo/",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Por matrícula: informe reducido gratis; el completo (8,67 €) incluye titulares, ITV con km y cargas.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "SUNARP · consulta vehicular (Perú)",
+          "u": "https://consultavehicular.sunarp.gob.pe/consulta-vehicular",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Consulta gratuita por placa con propietario, marca, modelo y VIN.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Blue Hydra",
+          "u": "https://github.com/pwnieexpress/blue_hydra",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Captura Bluetooth y lista los dispositivos rastreables del entorno. ⚠️ Pendiente de verificar antes de usarla en clase.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Arctic Shift",
+          "u": "https://arctic-shift.photon-reddit.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Recupera publicaciones y comentarios borrados de Reddit.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Reveddit",
+          "u": "https://www.reveddit.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Muestra comentarios de Reddit eliminados por moderadores.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "GeoAxis",
+          "u": "https://geoaxis.ai/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Deduce dónde se tomó una foto (alternativa abierta a GeoSpy). ⚠️ Pendiente de verificar antes de usarla en clase.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "JStylo",
+          "u": "https://github.com/psal/jstylo",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Estilometría: atribución de autoría por la forma de escribir. ⚠️ Pendiente de verificar antes de usarla en clase.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Argis",
+          "u": "https://pypi.org/project/argis/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Busca un usuario y su foto de perfil en cientos de webs. ⚠️ Pendiente de verificar antes de usarla en clase.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Insecam",
+          "u": "http://www.insecam.org/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Directorio de cámaras sin proteger. Solo como ejemplo en clase de dispositivos expuestos por contraseñas por defecto; no acceder a ellas.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Grayhat Warfare",
+          "u": "https://buckets.grayhatwarfare.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD4"
+          ],
+          "d": "Buscador de buckets en la nube abiertos. Uso legítimo: comprobar la exposición de la propia organización.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "ADS-B Exchange",
+          "u": "https://globe.adsbexchange.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [],
+          "d": "Seguimiento de vuelos sin filtrar (militares, jets privados).",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "MarineTraffic",
+          "u": "https://www.marinetraffic.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [],
+          "d": "Seguimiento de barcos en tiempo real por AIS (alternativa: VesselFinder).",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Global Fishing Watch",
+          "u": "https://globalfishingwatch.org/",
+          "t": "web",
+          "l": "EN",
+          "ud": [],
+          "d": "Detecta barcos «fantasma» y suplantación de AIS. ⚠️ Pendiente de verificar antes de usarla en clase.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Plataforma de Contratación del Sector Público",
+          "u": "https://contrataciondelestado.es/",
+          "t": "web",
+          "l": "ES",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Contratos públicos: p. ej., buscar «drones» para ver qué compra cada administración y por cuánto.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Caso · drones Policía Local de Sant Josep (Ibiza)",
+          "u": "https://ted.europa.eu/es/notice/147332-2026/pdf",
+          "t": "web",
+          "l": "ES",
+          "ud": [],
+          "d": "Anuncio en el TED: contrato de drones por 314.600 €.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Caso · drones Policía Local de Santander",
+          "u": "https://www.elfaradio.com/2026/05/24/el-ayuntamiento-incorporara-drones-para-vigilar-los-vertederos-de-la-costa-norte-y-formara-a-la-policia-local-en-su-uso/",
+          "t": "noticias",
+          "l": "ES",
+          "ud": [],
+          "d": "Cuatro drones por 31.485 €.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Caso · drones Policía Municipal de Madrid",
+          "u": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Noticias/La-Junta-de-Gobierno-ratifica-la-compra-de-diverso-material-por-parte-de-la-Policia-Municipal",
+          "t": "noticias",
+          "l": "ES",
+          "ud": [],
+          "d": "Quince drones por 1,2 M€ (nota oficial).",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "ABIS · reconocimiento facial de la Policía Nacional",
+          "u": "https://www.xataka.com/privacidad/policia-espanola-esta-probando-su-nuevo-sistema-reconocimiento-facial-cinco-millones-rostros",
+          "t": "noticias",
+          "l": "ES",
+          "ud": [
+            "UD5"
+          ],
+          "d": "Contexto: sistema con millones de rostros; útil para debatir RGPD y vigilancia.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Skopia",
+          "u": "https://github.com/NOLAM-CH/skopia",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Unas 20 herramientas OSINT reunidas en una sola página web.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "OpenPlanter",
+          "u": "https://github.com/shinmegamiboson/openplanter",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Agentes de IA que construyen un grafo de relaciones de una empresa. ⚠️ Pendiente de verificar antes de usarla en clase.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "TorBot",
+          "u": "https://github.com/DedSecInside/TorBot",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Rastrea una web .onion y genera un archivo consultable (alternativa: OnionSearch). ⚠️ Pendiente de verificar antes de usarla en clase.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "OSINT Hub",
+          "u": "https://pypi.org/project/osinthub/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Una veintena de búsquedas OSINT desde terminal. ⚠️ Pendiente de verificar antes de usarla en clase. Paquete de pip: revisar que no sea typosquatting.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "DarkFly",
+          "u": "https://github.com/Ranginang67/DarkFly-Tool",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [],
+          "d": "Instalador masivo de cientos de herramientas. ⚠️ Pendiente de verificar antes de usarla en clase. No ejecutar fuera de una VM desechable: instala código de terceros sin revisar.",
+          "alta": "2026-11-26"
+        },
+        {
+          "n": "Creepy",
+          "u": "https://github.com/ilektrojohn/creepy",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Geolocalización a partir de redes sociales. Sin verificar actividad; solo con consentimiento.",
+          "alta": "2026-12-02"
+        },
+        {
+          "n": "RouterSploit",
+          "u": "https://github.com/threat9/routersploit",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Framework de explotación de routers. Solo sobre equipos propios o autorizados.",
+          "alta": "2026-12-02"
+        },
+        {
+          "n": "Maigret",
+          "u": "https://github.com/soxoj/maigret",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Busca un nombre de usuario en miles de sitios y genera un informe (licencia MIT). Es perfilado de una persona: solo sobre uno mismo o con autorización; hay falsos positivos.",
+          "alta": "2026-12-19",
+          "profe": true
+        },
+        {
+          "n": "Flightradar24",
+          "u": "https://www.flightradar24.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Vuelos por ADS-B. Filtra aeronaves a petición y muchas militares no emiten: no es una fuente completa (comparar con ADS-B Exchange).",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Ahmia",
+          "u": "https://ahmia.fi/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Buscador de servicios .onion accesible desde la web normal; filtra contenido de abuso. Solo para explicar el concepto.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Intelligence X",
+          "u": "https://intelx.io/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Buscador comercial de filtraciones, pastes y archivo histórico. Maneja datos personales de terceros: solo con base legal.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "OSINT Industries",
+          "u": "https://www.osint.industries/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Búsqueda comercial por correo o teléfono de cuentas asociadas. Perfila a personas: no se usa con el alumnado.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "Social Analyzer",
+          "u": "https://github.com/qeeqbox/social-analyzer",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Busca un perfil en más de mil webs (CLI, API y web). Perfila a personas: solo con consentimiento.",
+          "alta": "2026-12-21"
+        },
+        {
+          "n": "TGStat",
+          "u": "https://tgstat.com/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Estadísticas públicas de canales de Telegram (crecimiento, alcance, citas): ayuda a ver si varios canales son una sola fuente repetida.",
+          "alta": "2026-12-25"
+        },
+        {
+          "n": "Telemetr",
+          "u": "https://telemetr.io/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Compara canales públicos de Telegram por audiencia, vistas y menciones.",
+          "alta": "2026-12-25"
+        },
+        {
+          "n": "Telethon",
+          "u": "https://docs.telethon.dev/",
+          "t": "biblioteca",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Biblioteca de Python para la API de Telegram. Solo con mensajes que se tenga permiso para analizar; cuidado con el RGPD y las condiciones de Telegram.",
+          "alta": "2026-12-25"
+        }
+      ]
+    },
+    {
       "id": "vuln",
       "h": "Gestión de vulnerabilidades",
       "d": "Priorizar qué parchear primero.",
@@ -3024,6 +3484,131 @@
           "d": "Informe del grupo de inteligencia de amenazas de Google (nov. 2025): por primera vez se detectan familias de malware que consultan un LLM en tiempo de ejecución (PROMPTFLUX reescribe su código con Gemini; PROMPTSTEAL, de APT28, genera órdenes al vuelo). Enganche defensivo: vigilar endpoints que llaman a APIs de IA y mantener el EDR activo."
         },
         {
+          "n": "Security Review (Anthropic)",
+          "u": "https://github.com/anthropics/claude-code-security-review",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Revisión de seguridad propia de Anthropic para Claude Code: recorre un diff de código, señala los fallos reales e ignora el ruido. Pensada como control previo a fusionar un cambio (pre-merge). Flujo de desarrollador: para la explicación en clase, no para el alumnado."
+        },
+        {
+          "n": "Trail of Bits · skills",
+          "u": "https://github.com/trailofbits/skills",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "profe": true,
+          "d": "Catálogo de skills de auditoría de una firma de seguridad reconocida (análisis estático con CodeQL/Semgrep, revisión diferencial de PR). Licencia CC BY-SA 4.0. Muestra cómo audita código un equipo profesional; tangencial a incidentes, de ahí que sea solo de apoyo docente."
+        },
+        {
+          "n": "SkillSpector (NVIDIA)",
+          "u": "https://github.com/NVIDIA/SkillSpector",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Escáner libre (Apache 2.0) que analiza una skill de IA antes de instalarla y detecta inyección de prompt, patrones maliciosos y riesgos. Ejemplo claro de cadena de suministro de agentes: un SKILL.md es una instrucción con permisos."
+        },
+        {
+          "n": "Agent Scan (Snyk)",
+          "u": "https://github.com/snyk/agent-scan",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Descubre y analiza componentes de agente en la máquina (skills, servidores MCP) buscando inyección de prompt y vulnerabilidades. Comparte nombres y descripciones con Snyk para el análisis: avisar de ello en clase."
+        },
+        {
+          "n": "MCP Scanner (Cisco)",
+          "u": "https://github.com/cisco-ai-defense/mcp-scanner",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Analiza servidores y herramientas MCP en busca de herramientas maliciosas, con reglas YARA y análisis con LLM. Complementa a «Awesome MCP Security»: pasa de la teoría del riesgo a comprobar un servidor concreto."
+        },
+        {
+          "n": "Cybersecurity AI (CAI)",
+          "u": "https://github.com/aliasrobotics/CAI",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Marco de Alias Robotics para crear agentes de seguridad ofensiva y defensiva con modelos de lenguaje. Licencia mixta (parte MIT, parte solo para investigación). Repositorio archivado: sin parches ni soporte; usar solo aislado y con autorización.",
+          "alta": "2026-12-18"
+        },
+        {
+          "n": "Strix",
+          "u": "https://github.com/usestrix/strix",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Agentes de IA que prueban una aplicación y validan los hallazgos con pruebas de concepto. Apache-2.0. Necesita Docker y una clave de un proveedor de modelos. «Authorized use only»: solo sistemas propios o con permiso escrito.",
+          "alta": "2026-12-18"
+        },
+        {
+          "n": "Nebula (Beryllium)",
+          "u": "https://github.com/berylliumsec/nebula",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Asistente con modelos de lenguaje para pentesting: reconocimiento, notas del trabajo, herramientas Kali en contenedores e informes. BSD-2-Clause; vista previa solo para Linux x86_64. Solo en sistemas propios o autorizados.",
+          "alta": "2026-12-18"
+        },
+        {
+          "n": "VulnHuntr",
+          "u": "https://github.com/protectai/vulnhuntr",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Busca con un modelo de lenguaje y análisis estático vulnerabilidades en código Python, siguiendo la entrada del usuario hasta el punto peligroso (LFI, AFO, RCE, XSS, SQLi, SSRF, IDOR). AGPL-3.0. Los resultados hay que confirmarlos a mano.",
+          "alta": "2026-12-18"
+        },
+        {
+          "n": "PentAGI",
+          "u": "https://github.com/vxcontrol/pentagi",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "profe": true,
+          "d": "Sistema de agentes de IA que planifica y ejecuta pruebas de penetración; se despliega con Docker Compose. MIT. La página no da advertencias legales visibles: solo con autorización escrita y en un entorno aislado.",
+          "alta": "2026-12-18"
+        },
+        {
           "n": "Google SAIF (Secure AI Framework)",
           "u": "https://saif.google",
           "t": "marco",
@@ -3163,10 +3748,18 @@
       ]
     },
     {
+      "id": "libros-ia-profe",
+      "h": "«Hacking IA» por unidades (solo profesorado)",
+      "d": "Qué apartados del libro de Chema Alonso encajan en cada unidad del módulo.",
+      "html": "<div class=\"tbl-wrap\"><table><thead><tr><th>Unidad</th><th>Apartado</th><th>Página</th><th>Uso en clase</th></tr></thead><tbody><tr><td>UD1</td><td>Alucinación de URL que lleva a phishing</td><td>142</td><td>Concienciación: comprobar los enlaces que da un asistente</td></tr><tr><td>UD2</td><td>Inyección indirecta en GitLab Duo</td><td>31</td><td>Comparar con EchoLeak y con la inyección vía log</td></tr><tr><td>UD3</td><td>Alucinación de paquetes que lleva a instalar malware</td><td>137</td><td>Investigar el origen de una dependencia maliciosa</td></tr><tr><td>UD4</td><td>Tríada letal y Regla de 2</td><td>229</td><td>Mínimo privilegio para agentes</td></tr><tr><td>UD4</td><td>Guardarraíles; hardening y defensas</td><td>233 y 255</td><td>Medidas de protección y sus límites</td></tr></tbody></table></div><p>Las páginas son de la edición en español, según el índice de la editorial. En la edición inglesa: alucinación de URL, 136; GitLab Duo, 30 (y más detalle en el apartado que empieza en la 183); paquetes, 132; tríada letal y Regla de 2, 223; guardarraíles, 227; fortificación, 249.</p><p><b>Actualizado el 28/12/2026:</b> leída completa la edición inglesa. Lo aprovechable, puesto al día, está en <a href=\"#segia\">Seguridad de los sistemas de IA</a>, y los puntos que conviene corregir antes de usarlo en clase, en la <a href=\"#segia-12\">revisión crítica</a>.</p>",
+      "items": [],
+      "profe": true
+    },
+    {
       "id": "blog-lado-mal",
       "h": "Reseña: el blog de Chema Alonso, «Un informático en el lado del mal»",
       "d": "Qué aporta el blog, cómo leerlo y qué entradas sobre seguridad de la IA encajan en el módulo.",
-      "html": "<p><b>Qué es.</b> El blog personal de Chema Alonso, en español y con publicación muy frecuente. En 2026 dedica buena parte de las entradas a la seguridad de la IA: resume artículos científicos y pruebas de concepto, con capturas y enlaces al original.</p>\n<p><b>Por qué interesa.</b> Es una forma rápida de enterarse en español de un ataque nuevo y de llegar al artículo que lo describe. Varias entradas tratan los mismos casos que el libro «Hacking IA», así que sirve para actualizarlo.</p>\n<p><b>Cómo leerlo.</b> Es una fuente <b>secundaria y de opinión</b>, con titulares llamativos y promoción de sus libros y de productos cercanos al autor. Para clase: leer la entrada, abrir la fuente original y citar esa.</p>\n<h4>Entrada destacada: Akvan, un gusano con la IA repartida (27/12/2026)</h4>\n<p>Explica un trabajo de investigación que divide un modelo de lenguaje entre muchos dispositivos infectados de poca potencia. Así desaparecen los puntos débiles de los gusanos con IA anteriores: el servidor central y la necesidad de equipos potentes.</p>\n<div class=\"tbl-wrap\"><table><thead><tr><th>Lo que cuenta la entrada</th><th>Lo que dice el artículo original</th></tr></thead><tbody>\n<tr><td>Multiplicar por diez los infectados llevaría unos 30 segundos</td><td>El artículo lo afirma, pero no encontramos la medición que lo respalda en la parte consultada</td></tr>\n<tr><td>Es un prototipo, no un gusano suelto en internet</td><td>Correcto: laboratorio aislado, casi todo en contenedores; el montaje físico tenía once dispositivos</td></tr>\n<tr><td>Dificulta la defensa al no haber un objetivo que bloquear</td><td>Los autores lo argumentan y proponen líneas de defensa <b>sin probar</b></td></tr></tbody></table></div>\n<p>El análisis está en <a href=\"#segia-7\">Inyección indirecta y gusanos con IA</a>. No se reproduce el ataque.</p>",
+      "html": "<p><b>Qué es.</b> El blog personal de Chema Alonso, en español y con publicación muy frecuente. En 2026 dedica buena parte de las entradas a la seguridad de la IA: resume artículos científicos y pruebas de concepto, con capturas y enlaces al original.</p>\n<p><b>Por qué interesa.</b> Es una forma rápida de enterarse en español de un ataque nuevo y de llegar al artículo que lo describe. Varias entradas tratan los mismos casos que el libro «Hacking IA», así que sirve para actualizarlo.</p>\n<p><b>Cómo leerlo.</b> Es una fuente <b>secundaria y de opinión</b>, con titulares llamativos y promoción de sus libros y de productos cercanos al autor. Para clase: leer la entrada, abrir la fuente original y citar esa.</p>\n<h4>Entrada destacada: Akvan, un gusano con la IA repartida (27/12/2026)</h4>\n<p>Explica un trabajo de investigación que divide un modelo de lenguaje entre muchos dispositivos infectados de poca potencia. Así desaparecen los puntos débiles de los gusanos con IA anteriores: el servidor central y la necesidad de equipos potentes.</p>\n<div class=\"tbl-wrap\"><table><thead><tr><th>Lo que cuenta la entrada</th><th>Lo que dice el artículo original</th></tr></thead><tbody>\n<tr><td>Multiplicar por diez los infectados llevaría unos 30 segundos</td><td>El artículo lo afirma, pero no encontramos la medición que lo respalda en la parte consultada</td></tr>\n<tr><td>Es un prototipo, no un gusano suelto en internet</td><td>Correcto: laboratorio aislado, casi todo en contenedores; el montaje físico tenía once dispositivos</td></tr>\n<tr><td>Dificulta la defensa al no haber un objetivo que bloquear</td><td>Los autores lo argumentan y proponen líneas de defensa <b>sin probar</b></td></tr></tbody></table></div>\n<!--p--><p><b>Uso en clase (UD3 y UD4, una sesión):</b> una pareja lee la entrada y otra el resumen del artículo. Juntas separan lo medido, lo simulado y lo supuesto, y proponen tres medidas de segmentación para los dispositivos IoT de TecnoMariña. El análisis está en <a href=\"#segia-7\">Inyección indirecta y gusanos con IA</a>. No se reproduce el ataque.</p><!--/p--><!--a <p>El análisis está en <a href=\"#segia-7\">Inyección indirecta y gusanos con IA</a>. No se reproduce el ataque.</p> a-->",
       "items": [
         {
           "n": "Un informático en el lado del mal (portada)",
@@ -4176,8 +4769,19 @@
             "UD1",
             "UD2"
           ],
-          "d": "Catálogo gratuito de máquinas virtuales deliberadamente vulnerables para descargar y atacar en el propio VirtualBox, sin conexión VPN. Propiedad de OffSec desde 2020.",
+          "d": "Archivo gratuito de máquinas virtuales deliberadamente vulnerables para descargar y atacar en un laboratorio aislado. Sin máquinas nuevas desde julio de 2022: comprobar la suma SHA-256 y usar red solo anfitrión.",
           "alta": "2026-12-27"
+        },
+        {
+          "n": "OffSec Proving Grounds Play",
+          "u": "https://www.offsec.com/labs/individual/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Máquinas de la comunidad de VulnHub que se lanzan en el navegador, sin descargar ni configurar la VM; gratis 3 horas al día con cuenta de OffSec.",
+          "alta": "2026-12-29"
         }
       ]
     },
