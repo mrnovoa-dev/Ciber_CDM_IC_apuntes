@@ -3329,6 +3329,29 @@
           ],
           "d": "Qué funciones de identidad trae cada licencia. Con Entra ID Free (incluido en una cuenta de Azure) se practican usuarios, grupos, SSO básico y MFA con los valores de seguridad predeterminados; el acceso condicional exige P1.",
           "alta": "2026-12-28"
+        },
+        {
+          "n": "The Big IAM Challenge (Wiz)",
+          "u": "https://bigiamchallenge.com/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Seis retos en el navegador: lees una política IAM de AWS, encuentras el error y consigues la bandera. Enseña por qué un bucket o una cola públicos son un incidente.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "Kubernetes Goat",
+          "u": "https://madhuakula.com/kubernetes-goat/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "d": "Clúster de Kubernetes vulnerable a propósito con escenarios guiados. Solo en un clúster de pruebas (kind o minikube), nunca en uno de trabajo.",
+          "alta": "2026-12-29"
         }
       ]
     },
@@ -3752,6 +3775,14 @@
       "h": "«Hacking IA» por unidades (solo profesorado)",
       "d": "Qué apartados del libro de Chema Alonso encajan en cada unidad del módulo.",
       "html": "<div class=\"tbl-wrap\"><table><thead><tr><th>Unidad</th><th>Apartado</th><th>Página</th><th>Uso en clase</th></tr></thead><tbody><tr><td>UD1</td><td>Alucinación de URL que lleva a phishing</td><td>142</td><td>Concienciación: comprobar los enlaces que da un asistente</td></tr><tr><td>UD2</td><td>Inyección indirecta en GitLab Duo</td><td>31</td><td>Comparar con EchoLeak y con la inyección vía log</td></tr><tr><td>UD3</td><td>Alucinación de paquetes que lleva a instalar malware</td><td>137</td><td>Investigar el origen de una dependencia maliciosa</td></tr><tr><td>UD4</td><td>Tríada letal y Regla de 2</td><td>229</td><td>Mínimo privilegio para agentes</td></tr><tr><td>UD4</td><td>Guardarraíles; hardening y defensas</td><td>233 y 255</td><td>Medidas de protección y sus límites</td></tr></tbody></table></div><p>Las páginas son de la edición en español, según el índice de la editorial. En la edición inglesa: alucinación de URL, 136; GitLab Duo, 30 (y más detalle en el apartado que empieza en la 183); paquetes, 132; tríada letal y Regla de 2, 223; guardarraíles, 227; fortificación, 249.</p><p><b>Actualizado el 28/12/2026:</b> leída completa la edición inglesa. Lo aprovechable, puesto al día, está en <a href=\"#segia\">Seguridad de los sistemas de IA</a>, y los puntos que conviene corregir antes de usarlo en clase, en la <a href=\"#segia-12\">revisión crítica</a>.</p>",
+      "items": [],
+      "profe": true
+    },
+    {
+      "id": "libros-pentest-profe",
+      "h": "Cinco libros de hacking web y pentesting (solo profesorado)",
+      "d": "Qué sigue valiendo de cada uno, qué ha caducado y cómo usarlo desde el lado defensivo.",
+      "html": "<div class=\"tbl-wrap\"><table><thead><tr><th>Libro</th><th>Qué sigue valiendo</th><th>Qué está desfasado</th><th>Uso en MP5021</th></tr></thead><tbody><tr><td><a href=\"https://www.wiley.com/en-us/The+Web+Application+Hacker%27s+Handbook%3A+Finding+and+Exploiting+Security+Flaws%2C+2nd+Edition-p-9781118026472\" target=\"_blank\" rel=\"noopener\"><b>The Web Application Hacker's Handbook</b>, 2.ª ed. (Stuttard y Pinto, Wiley, 2011)</a></td><td>La metodología completa del capítulo 21, los fallos de lógica y de control de acceso, y cómo pensar la superficie de ataque de una aplicación.</td><td>Todo lo de clientes pesados (applets de Java, Flash, Silverlight, ActiveX); no conoce SameSite, CSP moderna, API REST ni SPA.</td><td>Su sucesor es la Web Security Academy, del mismo autor y gratuita. Usar el libro solo para la metodología.</td></tr><tr><td><a href=\"https://nostarch.com/bughunting\" target=\"_blank\" rel=\"noopener\"><b>Real-World Bug Hunting</b> (Yaworski, No Starch, 2019)</a></td><td>Cada clase de fallo (redirección abierta, CSRF, XSS, SSRF, XXE, IDOR, OAuth, toma de subdominios, condiciones de carrera) contada con informes reales publicados en HackerOne. El capítulo 20, sobre cómo escribir un informe, sirve tal cual.</td><td>Algunos casos han perdido fuerza: desde 2020 Chrome y Edge tratan como SameSite=Lax las cookies que no lo indican, lo que frena mucho CSRF.</td><td>El mejor de los cinco para el módulo: cada caso es un incidente con causa, impacto y corrección. Toma de subdominios encaja con la gestión de DNS y activos.</td></tr><tr><td><a href=\"https://securepla.net/hacker-playbook/\" target=\"_blank\" rel=\"noopener\"><b>The Hacker Playbook 3</b> (Peter Kim, autoedición, 2018)</a></td><td>La visión de un ejercicio de red team de principio a fin y el capítulo final sobre el informe.</td><td>Las herramientas de mando y control y la evasión de antivirus han envejecido: Empire lo abandonaron sus autores en 2019 (lo continúa BC Security) y no trata AMSI ni EDR modernos.</td><td>Leerlo al revés: cada técnica es una regla que escribir en Wazuh o Sigma y un ATT&CK que mapear. Base para un ejercicio purple team.</td></tr><tr><td><a href=\"https://shop.elsevier.com/books/the-basics-of-hacking-and-penetration-testing/engebretson/978-0-12-411644-3\" target=\"_blank\" rel=\"noopener\"><b>The Basics of Hacking and Penetration Testing</b>, 1.ª ed. (Engebretson, Syngress, 2011)</a></td><td>El ciclo de una prueba de intrusión en cuatro fases (reconocimiento, escaneo, explotación y mantenimiento del acceso) explicado para principiantes.</td><td>Usa BackTrack, que fue sustituida por Kali en 2013, y herramientas y puertas traseras de hace quince años. Existe una 2.ª edición de 2013.</td><td>Solo para explicar las fases; los ejemplos concretos no se deben reproducir hoy.</td></tr><tr><td><a href=\"https://www.wiley.com/en-us/The+Browser+Hacker%27s+Handbook-p-9781118662090\" target=\"_blank\" rel=\"noopener\"><b>The Browser Hacker's Handbook</b> (Alcorn, Frichot y Orrù, Wiley, 2014)</a></td><td>Por qué un XSS es grave: el navegador «enganchado» como cabeza de puente (los autores crearon BeEF). La política del mismo origen y los riesgos de las extensiones.</td><td>Los capítulos de complementos (Flash, Java, NPAPI) están muertos: Flash dejó de existir el 31/12/2020 y los navegadores ya no cargan esos complementos.</td><td>Defensa: CSP estricta, gestión centralizada de extensiones permitidas y qué buscar en el proxy cuando un navegador hace peticiones periódicas a un servidor extraño.</td></tr></tbody></table></div><p><b>Ideas para clase sacadas de estos libros:</b></p><ul><li><b>Del ataque a la regla</b> (Hacker Playbook 3): elegir tres técnicas del libro, buscarlas en ATT&CK y escribir para cada una qué evento las delata en Wazuh.</li><li><b>Informe de incidente a partir de un informe de bug bounty</b> (Real-World Bug Hunting): el alumnado reescribe un caso del libro con el formato de informe del módulo (cronología, impacto, causa raíz, medidas).</li><li><b>¿Qué cambió?</b> (Web Application Hacker's Handbook y Browser Hacker's Handbook): dar un fallo del libro y preguntar qué defensa actual lo frena hoy (SameSite, CSP, fin de Flash).</li><li><b>Las fases de una intrusión</b> (Basics): situar en cada fase qué registros genera y quién los vería.</li></ul><p><b>Ojo con los PDF:</b> son obras con derechos de autor. No se suben al aula virtual ni se reparten; al alumnado se le enlaza la editorial, la biblioteca o el recurso gratuito equivalente (Web Security Academy, PortSwigger). <small>Revisados el 29/12/2026: índices y fechas de cada edición.</small></p>",
       "items": [],
       "profe": true
     },
@@ -4463,6 +4494,13 @@
       ]
     },
     {
+      "id": "labs-30",
+      "h": "30 laboratorios gratuitos y legales, por niveles",
+      "d": "Ruta de cinco niveles, del primer día a nube, IA y defensa.",
+      "html": "<div class=\"tbl-wrap\"><table><thead><tr><th>Nivel</th><th>Laboratorios (dónde se ejecutan)</th></tr></thead><tbody><tr><td>1 · Primer día</td><td><a href=\"https://overthewire.org/wargames/bandit/\" target=\"_blank\" rel=\"noopener\">Bandit (OverTheWire)</a> <small>(SSH)</small>, <a href=\"https://tryhackme.com/\" target=\"_blank\" rel=\"noopener\">TryHackMe</a> <small>(navegador; AttackBox 1 h/día)</small>, <a href=\"https://learn.cylabacademy.org/\" target=\"_blank\" rel=\"noopener\">CyLab Security Academy</a> <small>(navegador)</small>, <a href=\"https://ctf.hacker101.com/\" target=\"_blank\" rel=\"noopener\">Hacker101 CTF</a> <small>(navegador)</small>, <a href=\"https://app.hackthebox.com/starting-point\" target=\"_blank\" rel=\"noopener\">HTB Starting Point</a> <small>(navegador; parte gratis)</small>, <a href=\"https://xss-game.appspot.com/\" target=\"_blank\" rel=\"noopener\">Google XSS Game</a> <small>(navegador, sin cuenta)</small></td></tr><tr><td>2 · Webs</td><td><a href=\"https://portswigger.net/web-security\" target=\"_blank\" rel=\"noopener\">Web Security Academy</a> <small>(navegador)</small>, <a href=\"https://owasp.org/www-project-juice-shop/\" target=\"_blank\" rel=\"noopener\">OWASP Juice Shop</a> <small>(VM o contenedor)</small>, <a href=\"https://owasp.org/www-project-webgoat/\" target=\"_blank\" rel=\"noopener\">OWASP WebGoat</a> <small>(VM o contenedor)</small>, <a href=\"https://github.com/digininja/DVWA\" target=\"_blank\" rel=\"noopener\">DVWA</a> <small>(VM o contenedor)</small>, <a href=\"https://owasp.org/www-project-crapi/\" target=\"_blank\" rel=\"noopener\">OWASP crAPI</a> <small>(VM o contenedor)</small>, <a href=\"https://github.com/webpwnized/mutillidae\" target=\"_blank\" rel=\"noopener\">OWASP Mutillidae II</a> <small>(VM o contenedor)</small></td></tr><tr><td>3 · Máquinas</td><td><a href=\"https://pwn.college/\" target=\"_blank\" rel=\"noopener\">pwn.college</a> <small>(navegador)</small>, <a href=\"https://www.vulnhub.com/\" target=\"_blank\" rel=\"noopener\">VulnHub</a> <small>(VM; archivo sin altas desde 2022)</small>, <a href=\"https://vulhub.org/\" target=\"_blank\" rel=\"noopener\">Vulhub</a> <small>(Docker)</small>, <a href=\"https://github.com/rapid7/metasploitable3\" target=\"_blank\" rel=\"noopener\">Metasploitable 3</a> <small>(Vagrant)</small>, <a href=\"https://orange-cyberdefense.github.io/GOAD/\" target=\"_blank\" rel=\"noopener\">GOAD</a> <small>(VMs; 20–24 GB de RAM)</small>, <a href=\"https://exploit.education/\" target=\"_blank\" rel=\"noopener\">Exploit Education</a> <small>(VM)</small></td></tr><tr><td>4 · CTF</td><td><a href=\"https://cryptohack.org/\" target=\"_blank\" rel=\"noopener\">CryptoHack</a> <small>(navegador)</small>, <a href=\"https://www.root-me.org/\" target=\"_blank\" rel=\"noopener\">Root-Me</a> <small>(navegador; extras de pago)</small>, <a href=\"https://ctflearn.com/\" target=\"_blank\" rel=\"noopener\">CTFlearn</a> <small>(navegador)</small>, <a href=\"https://pwnable.kr/\" target=\"_blank\" rel=\"noopener\">pwnable.kr</a> <small>(SSH)</small>, <a href=\"https://microcorruption.com/\" target=\"_blank\" rel=\"noopener\">Microcorruption</a> <small>(navegador)</small>, <a href=\"https://crackmes.one/\" target=\"_blank\" rel=\"noopener\">crackmes.one</a> <small>(VM sin red)</small></td></tr><tr><td>5 · Nube, IA y defensa</td><td><a href=\"http://flaws.cloud/\" target=\"_blank\" rel=\"noopener\">flAWS</a> <small>(navegador, sin cuenta)</small>, <a href=\"https://bigiamchallenge.com/\" target=\"_blank\" rel=\"noopener\">The Big IAM Challenge</a> <small>(navegador)</small>, <a href=\"https://madhuakula.com/kubernetes-goat/\" target=\"_blank\" rel=\"noopener\">Kubernetes Goat</a> <small>(clúster de pruebas)</small>, <a href=\"https://gandalf.lakera.ai/\" target=\"_blank\" rel=\"noopener\">Gandalf (Lakera)</a> <small>(navegador)</small>, <a href=\"https://cyberdefenders.org/\" target=\"_blank\" rel=\"noopener\">CyberDefenders</a> <small>(plan gratuito limitado)</small>, <a href=\"https://letsdefend.io/\" target=\"_blank\" rel=\"noopener\">LetsDefend</a> <small>(plan gratuito básico (ahora de Hack The Box))</small></td></tr></tbody></table></div><p><b>Cómo usarla:</b> uno cada vez y hasta el final; quien empieza de cero, Bandit → TryHackMe → Web Security Academy. Si llevas media hora atascado, mira una pista y luego repítelo sin ella. Apunta cada laboratorio: qué probaste, qué funcionó y por qué (es tu portfolio).</p><p><b>Dos reglas fijas:</b> lo que se ejecuta «en tu PC» va en una máquina virtual aislada, nunca en tu sistema principal ni expuesto a internet; y estos laboratorios dan permiso, los sistemas de otros no.</p><p><small>Lista basada en «30 free labs to hack. Legally.» (semicolon.security), con enlaces y planes revisados por su autor el 22/12/2026; los planes gratuitos cambian. Cada laboratorio tiene además su ficha en «Plataformas de práctica y retos» o en «Nube».</small></p>",
+      "items": []
+    },
+    {
       "id": "practica",
       "h": "Plataformas de práctica y retos",
       "d": "Laboratorios legales para entrenar detección (blue) y ataque (red).",
@@ -4781,6 +4819,151 @@
             "UD4"
           ],
           "d": "Máquinas de la comunidad de VulnHub que se lanzan en el navegador, sin descargar ni configurar la VM; gratis 3 horas al día con cuenta de OffSec.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "Google XSS Game",
+          "u": "https://xss-game.appspot.com/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Seis niveles cortos de XSS en el navegador, sin cuenta. Buen calentamiento antes de la Web Security Academy.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "HTB Starting Point",
+          "u": "https://app.hackthebox.com/starting-point",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Máquinas guiadas de Hack The Box para empezar; en cada nivel hay algunas gratuitas y otras de pago.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "DVWA (Damn Vulnerable Web Application)",
+          "u": "https://github.com/digininja/DVWA",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Aplicación PHP vulnerable con niveles de seguridad bajo, medio, alto e imposible: comparar el código de cada nivel enseña qué arregla cada defensa. Solo en una VM sin salida a internet.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "OWASP Mutillidae II",
+          "u": "https://github.com/webpwnized/mutillidae",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Aplicación web vulnerable con más de cuarenta fallos y pistas que se activan cuando te atascas. Solo en contenedor o VM aislada.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "Vulhub",
+          "u": "https://vulhub.org/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "d": "Colección de entornos Docker Compose, cada uno con una vulnerabilidad real (con su CVE). Útil para reproducir un fallo y ver qué deja en los registros.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "Metasploitable 3",
+          "u": "https://github.com/rapid7/metasploitable3",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Máquina objetivo vulnerable de Rapid7 (Windows Server 2008 y Ubuntu 14.04), construida con Vagrant. Solo en red solo anfitrión.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "GOAD (Game of Active Directory)",
+          "u": "https://orange-cyberdefense.github.io/GOAD/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "d": "Laboratorio de Active Directory vulnerable de Orange Cyberdefense. Exige mucha RAM (unos 20 GB para GOAD-Light y 24 GB para el completo) y usa Windows de evaluación de 180 días. Interesante para el profesorado: genera eventos de AD reales para detectar con Wazuh.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "Exploit Education",
+          "u": "https://exploit.education/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Máquinas descargables (Phoenix, Nebula, Fusion…) para aprender corrupción de memoria y escalada en Linux. Empieza por Phoenix.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "Root-Me",
+          "u": "https://www.root-me.org/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Cientos de retos de todas las categorías (web, red, criptografía, forense, esteganografía). Gratis con extras de pago; en francés e inglés.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "CTFlearn",
+          "u": "https://ctflearn.com/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Retos CTF cortos filtrables por dificultad: uno fácil al día.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "pwnable.kr",
+          "u": "https://pwnable.kr/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Retos de explotación de binarios por SSH; empieza por «fd». Nivel avanzado.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "Microcorruption",
+          "u": "https://microcorruption.com/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Depurador en el navegador: cada nivel es una cerradura electrónica que hay que abrir leyendo ensamblador.",
+          "alta": "2026-12-29"
+        },
+        {
+          "n": "crackmes.one",
+          "u": "https://crackmes.one/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Programas de ingeniería inversa subidos por usuarios. Al ser binarios de terceros, solo se ejecutan en una VM sin red y con instantánea.",
           "alta": "2026-12-29"
         }
       ]
