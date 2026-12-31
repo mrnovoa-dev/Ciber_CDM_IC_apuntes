@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-31",
   "intro": "Catálogo vivo de recursos externos agrupados por temática: organismos, normativa, marcos, herramientas del laboratorio, plataformas de práctica, cursos, certificaciones, vídeos, noticias y empresas. Cada ficha indica el tipo, el idioma y las unidades del módulo con las que encaja. Se amplía a medida que aparecen recursos nuevos (marcados como <b>nuevo</b>). Usa el buscador o los filtros por tipo.",
   "aviso": "Las herramientas ofensivas, los mapas de ataques y las plataformas de hacking se usan solo con fines formativos, en el laboratorio aislado o en plataformas que lo autorizan expresamente. Nunca contra sistemas de terceros.",
   "cats": [
@@ -819,6 +819,18 @@
           ],
           "d": "Binarios, scripts y librerías de Windows que los atacantes reutilizan (certutil, mshta, rundll32…), con su técnica ATT&CK y referencias de detección.",
           "alta": "2026-12-27"
+        },
+        {
+          "n": "osquery",
+          "u": "https://github.com/osquery/osquery",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Consulta un equipo con SQL: procesos, puertos, usuarios, tareas programadas. Para probar: SELECT DISTINCT name FROM processes; Wazuh puede recoger sus resultados.",
+          "alta": "2026-12-31"
         }
       ]
     },
@@ -2369,6 +2381,17 @@
           ],
           "d": "Lista oficial de medios que aceptan filtraciones por SecureDrop, con su dirección .onion: sirve para comprobar que una dirección es la verdadera.",
           "alta": "2026-12-25"
+        },
+        {
+          "n": "Personal Security Checklist",
+          "u": "https://digital-defense.io/",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Lista de comprobación para revisar cuentas, dispositivos, navegación y red. Cada consejo indica su prioridad. Código abierto.",
+          "alta": "2026-12-31"
         }
       ]
     },
@@ -3015,7 +3038,7 @@
         },
         {
           "n": "PyRIT (Microsoft)",
-          "u": "https://github.com/Azure/PyRIT",
+          "u": "https://github.com/microsoft/PyRIT",
           "t": "herramienta",
           "l": "EN",
           "ud": [
@@ -3182,6 +3205,30 @@
           ],
           "d": "Estándar abierto para firmar el origen y los cambios de imágenes y vídeos.",
           "alta": "2026-12-28"
+        },
+        {
+          "n": "OWASP FinBot CTF",
+          "u": "https://owasp-finbot-ctf.org/",
+          "t": "plataforma",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "d": "Empresa ficticia con agentes de IA vulnerables: reconocimiento, salto de políticas, fuga de datos y herramientas MCP envenenadas. En el navegador, con registro.",
+          "alta": "2026-12-31"
+        },
+        {
+          "n": "Invariant Labs · envenenamiento de herramientas MCP",
+          "u": "https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4"
+          ],
+          "d": "Aviso de abril de 2025 que describió las órdenes ocultas en descripciones de herramientas y sus variantes. Control propio con huellas en Ampliación · Seguridad de los sistemas de IA.",
+          "alta": "2026-12-31"
         }
       ]
     },
@@ -3529,6 +3576,31 @@
           ],
           "d": "Cacerías de amenazas documentadas en cuadernos Jupyter con datos grabados (MIT).",
           "alta": "2026-12-24"
+        },
+        {
+          "n": "Loghub · registros reales para practicar",
+          "u": "https://github.com/logpai/loghub",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Colección de registros de sistemas reales (SSH, Linux, Windows, Apache…) para investigación. Sin anonimizar en su mayoría. Práctica propia en la UD2 con el de OpenSSH.",
+          "alta": "2026-12-31"
+        },
+        {
+          "n": "ir-playbook · phishing",
+          "u": "https://github.com/Haider9786/ir-playbook",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD3",
+            "UD4",
+            "UD5"
+          ],
+          "d": "Procedimiento de phishing para nivel 1 de SOC: clasificación por gravedad, árbol de decisión, contención y plantillas. Es de un particular: ver sus lagunas en Notas · Revisión crítica.",
+          "alta": "2026-12-31"
         }
       ]
     },
@@ -3813,6 +3885,17 @@
           ],
           "d": "Vectores de XSS por evento, etiqueta y navegador. Útil para probar filtros y la CSP de una aplicación propia o de laboratorio; nunca contra webs ajenas.",
           "alta": "2026-12-27"
+        },
+        {
+          "n": "OWASP · Logging Cheat Sheet",
+          "u": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Qué debe registrar una aplicación y qué no: contraseñas, tokens e identificadores de sesión quedan fuera.",
+          "alta": "2026-12-31"
         }
       ]
     },
@@ -4502,6 +4585,17 @@
           ],
           "d": "Directorio de informes de bug bounty, divulgación responsable y pruebas de penetración, para leer cómo se redactan.",
           "alta": "2026-12-19"
+        },
+        {
+          "n": "OpenAI · Safety Bug Bounty",
+          "u": "https://openai.com/index/safety-bug-bounty",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD4"
+          ],
+          "d": "Ejemplo de alcance para fallos de IA: inyección de terceros reproducible al menos la mitad de las veces; jailbreaks, fuera. Las reglas cambian: leer la página vigente.",
+          "alta": "2026-12-31"
         }
       ]
     },
@@ -4731,13 +4825,13 @@
         },
         {
           "n": "Linux Journey",
-          "u": "https://linuxjourney.com/",
+          "u": "https://labex.io/linuxjourney",
           "t": "curso",
           "l": "EN",
           "ud": [
             "UD1"
           ],
-          "d": "Itinerario interactivo y gratuito para aprender Linux paso a paso, desde la línea de órdenes hasta los permisos y los procesos.",
+          "d": "Itinerario interactivo y gratuito para aprender Linux paso a paso, desde la línea de órdenes hasta los permisos y los procesos. Ahora lo mantiene LabEx, con el contenido abierto en GitHub (labex-labs/linuxjourney).",
           "alta": "2026-12-19"
         },
         {
@@ -4885,6 +4979,40 @@
           ],
           "d": "Curso de posgrado del MIT (Nickolai Zeldovich) con vídeos, apuntes, laboratorios y exámenes, licencia CC BY-NC-SA. De 2014: muy bueno para fundamentos, ejemplos algo antiguos. Nivel avanzado.",
           "alta": "2026-12-27"
+        },
+        {
+          "n": "Microsoft · Security 101",
+          "u": "https://github.com/microsoft/Security-101",
+          "t": "curso",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Lecciones cortas con cuestionario sobre fundamentos: identidad, red, operaciones, aplicaciones, datos y seguridad de IA y agentes.",
+          "alta": "2026-12-31"
+        },
+        {
+          "n": "GitHub Skills · Introduction to Secret Scanning",
+          "u": "https://github.com/skills/introduction-to-secret-scanning",
+          "t": "curso",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD4"
+          ],
+          "d": "Ejercicio guiado de unos 15 minutos: detectar claves subidas a un repositorio y bloquearlas antes del envío. Pide cuenta de GitHub; usar solo claves de prueba.",
+          "alta": "2026-12-31"
+        },
+        {
+          "n": "What happens when…",
+          "u": "https://github.com/alex/what-happens-when",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Todo lo que ocurre entre escribir una dirección y ver la página: teclado, DNS, TCP, TLS y servidor. Buen repaso antes de leer capturas de red. CC0.",
+          "alta": "2026-12-31"
         }
       ]
     },
