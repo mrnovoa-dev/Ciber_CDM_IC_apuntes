@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "intro": "Catálogo vivo de recursos externos agrupados por temática: organismos, normativa, marcos, herramientas del laboratorio, plataformas de práctica, cursos, certificaciones, vídeos, noticias y empresas. Cada ficha indica el tipo, el idioma y las unidades del módulo con las que encaja. Se amplía a medida que aparecen recursos nuevos (marcados como <b>nuevo</b>). Usa el buscador o los filtros por tipo.",
   "aviso": "Las herramientas ofensivas, los mapas de ataques y las plataformas de hacking se usan solo con fines formativos, en el laboratorio aislado o en plataformas que lo autorizan expresamente. Nunca contra sistemas de terceros.",
   "cats": [
@@ -1921,6 +1921,18 @@
           ],
           "d": "Estimaciones públicas de usuarios, relés y ancho de banda de Tor a lo largo del tiempo. Datos agregados: no dicen quién visita qué.",
           "alta": "2026-12-25"
+        },
+        {
+          "n": "Google · Retirar información ocultada mal de la Búsqueda",
+          "u": "https://developers.google.com/search/docs/crawling-indexing/keep-redacted-information-out",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD4"
+          ],
+          "d": "Guía oficial para publicar documentos con datos tachados sin dejarlos legibles y para retirarlos si ya se han indexado. Los nombres de fichero también cuentan.",
+          "alta": "2027-01-01"
         }
       ],
       "origen": "Incluye el tema de un reel de cyberwithjohann («5 search engines hackers use instead of Google, and what they show about your own network»); selección propia, no la lista del vídeo."
@@ -2539,6 +2551,18 @@
           ],
           "d": "Escáner de vulnerabilidades y malas configuraciones en imágenes de contenedor, dependencias, IaC y Kubernetes.",
           "alta": "2026-12-25"
+        },
+        {
+          "n": "Metasploit Framework · código",
+          "u": "https://github.com/rapid7/metasploit-framework",
+          "t": "repo",
+          "l": "EN",
+          "ud": [
+            "UD2",
+            "UD3"
+          ],
+          "d": "Código del marco de explotación más conocido. En el módulo se usa para comprobar qué hace cada orden y qué rastro deja (Notas, tema 14), no para atacar.",
+          "alta": "2027-01-01"
         }
       ]
     },
