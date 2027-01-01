@@ -1543,6 +1543,28 @@
           ],
           "d": "Sandbox con análisis dinámico y estático para Windows, Linux, macOS y Android. En la versión pública todos los envíos son visibles para cualquiera y no se pueden borrar.",
           "alta": "2026-12-12"
+        },
+        {
+          "n": "capa (Mandiant)",
+          "u": "https://github.com/mandiant/capa",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Enumera qué podría hacer un ejecutable sin lanzarlo y lo relaciona con ATT&CK. Una capacidad no prueba mala intención: ver el ejemplo con curl en Notas, tema 12. Apache 2.0.",
+          "alta": "2027-01-01"
+        },
+        {
+          "n": "EMBA",
+          "u": "https://github.com/e-m-b-a/emba",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Analiza el firmware de routers, cámaras y otros dispositivos: componentes antiguos, claves incluidas y lista de materiales (SBOM). GPL-3.0.",
+          "alta": "2027-01-01"
         }
       ]
     },
@@ -2404,6 +2426,17 @@
           ],
           "d": "Lista de comprobación para revisar cuentas, dispositivos, navegación y red. Cada consejo indica su prioridad. Código abierto.",
           "alta": "2026-12-31"
+        },
+        {
+          "n": "Universidad de Viena · enumeración de cuentas de WhatsApp",
+          "u": "https://www.univie.ac.at/en/news/detail/forscherinnen-entdecken-grosse-sicherheitsluecke-in-whatsapp",
+          "t": "web",
+          "l": "EN",
+          "ud": [
+            "UD1"
+          ],
+          "d": "Cómo se confirmaron 3.500 millones de cuentas a partir de números de teléfono y por qué importa limitar las consultas.",
+          "alta": "2027-01-01"
         }
       ]
     },
@@ -2673,6 +2706,29 @@
           ],
           "d": "Colección comunitaria de fuentes de inteligencia de amenazas de la web profunda y oscura (foros, mercados, canales, blogs de ransomware). Para el profesorado y equipos de CTI; no se visitan las fuentes en clase.",
           "alta": "2026-12-25"
+        },
+        {
+          "n": "dnstwist",
+          "u": "https://github.com/elceef/dnstwist",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD1",
+            "UD2"
+          ],
+          "d": "Genera dominios parecidos al propio para detectar suplantaciones. Práctica en Notas, tema 1. Sin cambios desde abril de 2025.",
+          "alta": "2027-01-01"
+        },
+        {
+          "n": "AIL Framework",
+          "u": "https://github.com/ail-project/ail-framework",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Recoge y analiza información no estructurada (pegados, foros, Tor) para encontrar filtraciones. Instalación pesada; solo como referencia. AGPL-3.0.",
+          "alta": "2027-01-01"
         }
       ]
     },
@@ -3996,6 +4052,17 @@
           ],
           "d": "Honeypot de código abierto (GPL-3.0) que simula SSH, HTTP, TCP o MCP, con un modelo de lenguaje (OpenAI u Ollama) que responde como un servidor real. Ejecútalo aislado de la red real y cambia los valores por defecto.",
           "alta": "2026-12-12"
+        },
+        {
+          "n": "agent-honeypot",
+          "u": "https://github.com/alizafarbati/agent-honeypot",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD3"
+          ],
+          "d": "Servidor MCP señuelo que registra lo que intenta un agente de IA. Proyecto muy joven (septiembre de 2026, 21 commits): solo en VM aislada.",
+          "alta": "2027-01-01"
         }
       ]
     },
