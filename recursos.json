@@ -1746,7 +1746,7 @@
           "ud": [
             "UD2"
           ],
-          "d": "Automatización de reconocimiento OSINT."
+          "d": "Automatización de reconocimiento OSINT. Repositorio sin cambios desde noviembre de 2023."
         },
         {
           "n": "Recon-ng",
@@ -1919,7 +1919,7 @@
           "ud": [
             "UD2"
           ],
-          "d": "Extrae metadatos (autores, rutas, impresoras) de los documentos de un dominio. Solo Windows, GPL, sin cambios desde 2022. Descarga desde el sitio: es activo; usar sobre el dominio propio.",
+          "d": "Extrae metadatos (autores, rutas, impresoras) de los documentos de un dominio. Solo Windows, GPL, sin cambios desde 2022. Descarga desde el sitio: es activo; usar sobre el dominio propio. Repositorio sin cambios desde agosto de 2021.",
           "alta": "2026-12-21"
         },
         {
@@ -1955,6 +1955,50 @@
           ],
           "d": "Guía oficial para publicar documentos con datos tachados sin dejarlos legibles y para retirarlos si ya se han indexado. Los nombres de fichero también cuentan.",
           "alta": "2027-01-01"
+        },
+        {
+          "n": "Subfinder",
+          "u": "https://github.com/projectdiscovery/subfinder",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Busca subdominios en fuentes pasivas. MIT. Útil para inventariar lo que expone un dominio propio o autorizado.",
+          "alta": "2027-01-02"
+        },
+        {
+          "n": "OWASP Amass",
+          "u": "https://github.com/owasp-amass/amass",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Mapa de dominios, subdominios y redes de una organización. Apache-2.0. Tiene modo activo: solo sobre dominios propios o con permiso escrito.",
+          "alta": "2027-01-02"
+        },
+        {
+          "n": "DNSDumpster",
+          "u": "https://dnsdumpster.com/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Registros DNS y equipos visibles de un dominio, desde el navegador y sin instalar nada. La versión gratuita limita los resultados.",
+          "alta": "2027-01-02"
+        },
+        {
+          "n": "Wayback Machine",
+          "u": "https://web.archive.org/",
+          "t": "herramienta",
+          "l": "EN",
+          "ud": [
+            "UD2"
+          ],
+          "d": "Copias antiguas de páginas web. Sirve para ver qué se publicó y se borró, o cómo era una web antes de un incidente.",
+          "alta": "2027-01-02"
         }
       ],
       "origen": "Incluye el tema de un reel de cyberwithjohann («5 search engines hackers use instead of Google, and what they show about your own network»); selección propia, no la lista del vídeo."
